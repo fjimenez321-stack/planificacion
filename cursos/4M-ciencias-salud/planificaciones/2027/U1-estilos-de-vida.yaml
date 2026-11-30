@@ -1,0 +1,122 @@
+# Cuarto Medio · Ciencias de la Salud (Formación Diferenciada) · 2027 — borrador; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD I: Salud, sociedad y estilos de vida'
+  profesor: Felipe Jiménez
+  curso: Cuarto Medio
+  asignatura: Ciencias de la Salud
+  mes: Marzo y abril
+proposito: Se espera que los estudiantes comprendan cómo los diferentes estilos de vida de la población repercuten
+  en el bienestar y la salud de las personas, para que tomen conciencia y valoren una vida saludable, y que reconozcan
+  cómo la calidad del aire, las aguas y los suelos afecta la salud humana y qué mecanismos biológicos explican ese efecto.
+objetivos:
+- oa: OA3
+  texto: Analizar relaciones causales entre los estilos de vida y la salud humana integral a través de sus efectos
+    sobre el metabolismo, la energética celular, la fisiología y la conducta.
+- oa: OA4
+  texto: Investigar y comunicar la relación entre la calidad del aire, las aguas y los suelos con la salud humana,
+    así como los mecanismos biológicos subyacentes.
+duracion: 8 semanas
+semanas:
+- semana: 1
+  oa:
+  - OA3
+  tema: Salud integral y estilos de vida
+  actividades: 'Diagnóstico escrito. Análisis de los casos recurrentes del curso (persona sedentaria, dieta alta en
+    ultraprocesados, estrés crónico y falta de sueño, atleta de elite). Mapa de factores del estilo de vida (alimentación,
+    sueño, actividad física, estrés, ambiente) y de las dimensiones física, mental y social de la salud.'
+  objetivos_especificos: Distinguir las dimensiones física, mental y social de la salud integral y los factores del
+    estilo de vida que influyen en ella.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Diagnóstico (sin nota) e inicio de bitácora (OA3-i1)
+- semana: 2
+  oa:
+  - OA3
+  tema: Sueño, estrés y conducta
+  actividades: 'Actividad 1 del programa: test de calidad del sueño, análisis de gráficos de sueño y estrés en la
+    población chilena y del estudio en ratones sobre la eliminación de amiloide β durante el sueño. Mini clase sobre
+    cortisol. Test de Stroop antes y después de un estímulo estresante (ruido leve). Infografía por grupos sobre la
+    fisiología del sueño.'
+  objetivos_especificos: Explicar cómo el sueño y el estrés modifican la fisiología y la conducta, a partir de datos
+    y de un experimento simple.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Infografía con lista de cotejo y tabla de tiempos del test de Stroop (OA3-i1, OA3-i2)
+- semana: 3
+  oa:
+  - OA3
+  tema: Drogas, sistema nervioso y conducta
+  actividades: 'Actividad 2 del programa: mapa mental del sistema nervioso y la sinapsis; análisis de tres gráficos
+    del estudio nacional de drogas (SENDA) en población escolar; modelo de cómo actúa una droga en la sinapsis y
+    sus efectos a corto, mediano y largo plazo.'
+  objetivos_especificos: Explicar cómo el consumo o abuso de sustancias altera la sinapsis, el bienestar psicosocial
+    y la conducta.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Modelo de sinapsis con preguntas y ticket de salida (OA3-i3)
+- semana: 4
+  oa:
+  - OA3
+  tema: Metabolismo y energética celular
+  actividades: 'Actividad 3 del programa: mini clase de ATP, metabolismo basal y gasto energético. Experimento: frecuencia
+    cardíaca en reposo y después de 30 s de actividad, con gráfico. Análisis de curvas glicémicas de alimentos con
+    índice glicémico alto y bajo; construcción de un «semáforo metabólico» de alimentos.'
+  objetivos_especificos: Relacionar la actividad física y la alimentación con el metabolismo y la energética celular,
+    a partir de datos propios y de curvas glicémicas.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Gráfico de frecuencia cardíaca con interpretación y ficha de curvas glicémicas (OA3-i5);
+    Kahoot de cierre del bloque
+- semana: 5
+  oa:
+  - OA3
+  tema: ¿Somos lo que comemos? Modelo causal de los hábitos
+  actividades: 'Actividad 3 del programa: análisis de datos de actividad física, sedentarismo y comida rápida en Chile;
+    investigación breve sobre endorfinas. Trabajo grupal: modelo causal que une hábitos (sueño, dieta, ejercicio,
+    pantallas) con los sistemas metabólico, nervioso y cardiovascular. Columna de opinión «¿Somos lo que comemos?»
+    con estructura AER.'
+  objetivos_especificos: Argumentar, con un modelo causal basado en evidencia, que el cuidado de la salud integral
+    es una responsabilidad compartida entre el individuo y su entorno social.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: 'Evaluación N°1 (OA3): modelo causal y columna de opinión con rúbrica (OA3-i4, OA3-i5, OA3-i6)'
+- semana: 6
+  oa:
+  - OA4
+  tema: Calidad del aire y del agua, y salud
+  actividades: 'Actividad 4 del programa: interpretación de tablas y gráficos de MP2,5 y MP10 en Chile (Temuco, Quintero-Puchuncaví)
+    y de contaminación química del agua (nitratos, metales pesados). Mecanismos: daño en alvéolos, sistema cardiovascular
+    y sistema nervioso. Experimento de filtración de aire con algodón o filtro de café.'
+  objetivos_especificos: Explicar los efectos de contaminantes del aire y del agua sobre la salud y sus mecanismos
+    sistémicos, celulares y moleculares.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Registro del experimento de filtración con preguntas de análisis (OA4-i2)
+- semana: 7
+  oa:
+  - OA4
+  tema: Suelos y contaminantes de nuestra realidad local
+  actividades: 'Actividad 4 del programa: casos de suelos con plomo, arsénico y glifosato. Experimento: filtración
+    de agua en suelo limpio y en suelo con colorante. Investigación por grupos de un contaminante presente en la comuna
+    o la región, sus efectos en la salud y una propuesta de acción comunitaria.'
+  objetivos_especificos: Investigar un contaminante de la realidad local y evaluar las implicancias éticas, sociales,
+    ambientales y económicas de sus efectos sobre la salud.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: 'Evaluación N°2 (OA4): informe de investigación local con propuesta comunitaria, rúbrica (OA4-i1,
+    OA4-i2, OA4-i3)'
+- semana: 8
+  oa:
+  - OA3
+  - OA4
+  tema: 'Evaluación: Estilos de vida y prácticas que afectan la salud'
+  actividades: 'Actividad de Evaluación del programa: análisis de datos sobre perfiles de estilos de vida de la población
+    chilena y preguntas sobre cómo los hábitos, el entorno y los factores sociales afectan el bienestar. Cierre de
+    unidad con semáforo pedagógico.'
+  objetivos_especificos: Evaluar cómo los estilos de vida y el ambiente afectan la salud integral, integrando lo aprendido
+    en la unidad.
+  bloom: Evaluar
+  evaluacion_formativa: 'Evaluación N°3 (OA3, OA4): prueba de desarrollo y selección múltiple (OA3-i2, OA3-i4, OA3-i5,
+    OA3-i6, OA4-i2) y semáforo pedagógico'
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: La unidad parte describiendo la salud integral y los factores del estilo de vida (recordar, comprender), pasa
+    a explicar mecanismos con datos y experimentos simples (aplicar, analizar) y cierra cada OA con un producto que
+    exige argumentar o evaluar (columna de opinión e investigación local). Recoge las sesiones de 2026 (frecuencia
+    cardíaca, curvas glicémicas, test de Stroop, filtración de aire y suelo) dentro de las actividades del programa.

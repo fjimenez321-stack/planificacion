@@ -1,0 +1,109 @@
+# Cuarto Medio · Ciencias de la Salud (Formación Diferenciada) · 2027 — borrador; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD IV: Ciencia y tecnología al servicio de la salud'
+  profesor: Felipe Jiménez
+  curso: Cuarto Medio
+  asignatura: Ciencias de la Salud
+  mes: Octubre y noviembre
+proposito: Esta unidad busca que los estudiantes evalúen cómo la ciencia, la tecnología y la innovación mejoran la
+  salud y la calidad de vida, considerando cuánto dependemos de ellas y qué consecuencias éticas, sociales y económicas
+  tienen sus aplicaciones en medicina.
+objetivos:
+- oa: OA5
+  texto: Evaluar cómo el desarrollo científico y tecnológico a través de innovaciones en biotecnología, nanomedicina,
+    medicina nuclear, imagenología, farmacología, entre otras, influyen en la calidad de vida de las personas.
+duracion: 8 semanas
+semanas:
+- semana: 1
+  oa:
+  - OA5
+  tema: Ciencia, tecnología y sociedad
+  actividades: 'Actividad 1 del programa: línea de tiempo de innovaciones médicas (rayos X, antibióticos, vacunas,
+    resonancia magnética, telemedicina, análisis de datos). Cierre con un pitch breve de una carrera universitaria
+    del área de la salud como orientación vocacional.'
+  objetivos_especificos: Describir cómo distintas innovaciones científico-tecnológicas han mejorado la medicina a través
+    del tiempo.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Línea de tiempo comentada (OA5-i2)
+- semana: 2
+  oa:
+  - OA5
+  tema: ¿Quién financia la ciencia?
+  actividades: 'Actividad 1 del programa: casos de financiamiento público (ANID, CORFO) y privado de investigación
+    en salud; debate sobre el rol de cada uno y sobre cómo otras disciplinas (ingeniería, informática, física) aportan
+    a la salud.'
+  objetivos_especificos: Argumentar sobre el rol de instituciones públicas y privadas en el financiamiento de la investigación
+    e innovación en salud.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Pauta de participación argumentada en el debate (OA5-i3, OA5-i4)
+- semana: 3
+  oa:
+  - OA5
+  tema: Vacunas made in Chile
+  actividades: 'Actividad 2 del programa: análisis de la cobertura de vacunación en Chile y de las razones de su caída;
+    historia y mecanismo de acción de las vacunas; análisis de la noticia sobre la terapia TAPCells contra el melanoma.'
+  objetivos_especificos: Analizar las implicancias sociales, éticas y médicas del uso de vacunas en la población.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Guía de análisis de datos de cobertura y ticket de salida (OA5-i2, OA5-i5); Kahoot de cierre
+    del bloque
+- semana: 4
+  oa:
+  - OA5
+  tema: Tecno-diabetes
+  actividades: 'Actividad 3 del programa: repaso de la regulación de la glicemia por el páncreas; tendencia de la diabetes
+    en Chile; comparación de tecnologías para la diabetes tipo 1 (insulinas, bomba de insulina, monitor continuo de
+    glucosa) y modelo del funcionamiento de un dispositivo.'
+  objetivos_especificos: Formular preguntas y modelar el funcionamiento de una tecnología médica, evaluando sus alcances
+    y limitaciones.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Modelo del dispositivo con preguntas de análisis (OA5-i1, OA5-i6)
+- semana: 5
+  oa:
+  - OA5
+  tema: Innovaciones tecnológicas en VPH
+  actividades: 'Actividad 4 del programa: datos de VPH y cáncer cervicouterino en Chile (factores de riesgo, tamizaje,
+    tratamiento, vacunación). Ensayo sobre las controversias de la vacunación contra el VPH, con estructura AER.'
+  objetivos_especificos: Evaluar los beneficios, perjuicios e implicancias de una innovación biotecnológica en la salud
+    de la población.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: 'Evaluación N°1 (OA5): ensayo con rúbrica (OA5-i5, OA5-i6)'
+- semana: 6
+  oa:
+  - OA5
+  tema: Investigación de una tecnología médica usada en Chile
+  actividades: 'Actividad de Evaluación del programa (parte 1): cada grupo elige una tecnología (imagenología, medicina
+    nuclear, nanomedicina, un fármaco, una terapia biotecnológica) e investiga su historia, su funcionamiento, sus
+    beneficios, sus limitaciones y sus implicancias.'
+  objetivos_especificos: Investigar una innovación médica distinguiendo evidencia científica de interpretación en
+    las fuentes.
+  bloom: Analizar
+  evaluacion_formativa: Avance de investigación con lista de cotejo
+- semana: 7
+  oa:
+  - OA5
+  tema: Feria de ciencia, tecnología y salud
+  actividades: 'Actividad de Evaluación del programa (parte 2): póster o infografía y exposición en una feria científica
+    abierta al colegio.'
+  objetivos_especificos: Comunicar cómo una innovación científico-tecnológica influye en la calidad de vida de las
+    personas.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: 'Evaluación N°2 (OA5): póster y exposición en la feria con rúbrica (OA5-i1, OA5-i2, OA5-i4,
+    OA5-i6)'
+- semana: 8
+  oa:
+  - OA5
+  tema: Cierre de unidad y del curso
+  actividades: Retroalimentación de la feria, coevaluación y autoevaluación. Semáforo pedagógico de la unidad y del
+    año. Semana de holgura por el término anticipado de cuarto medio.
+  objetivos_especificos: Evaluar su propio aprendizaje sobre ciencia, tecnología y salud durante el año.
+  bloom: Evaluar
+  evaluacion_formativa: Autoevaluación, coevaluación y semáforo pedagógico
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: La unidad parte describiendo innovaciones médicas (recordar, comprender), analiza casos concretos de vacunas,
+    diabetes y VPH (aplicar, analizar) y termina evaluando una tecnología y comunicándola en una feria (evaluar, crear).
+    Por pedido de 2026, la unidad no usa los casos recurrentes del curso. La semana 8 queda como holgura si el cierre
+    de cuarto medio se adelanta.

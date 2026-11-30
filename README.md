@@ -38,6 +38,7 @@ python scripts/generar_docx.py cursos/2M-fisica/planificaciones/2027/U3-energia-
 | `2M-biologia` | 2027: 4 unidades, 36 semanas (borrador) |
 | `2M-fisica` | 2027: 4 unidades, 36 semanas (borrador) + 2026: U3 |
 | `4M-fisica` | 2027: 4 unidades, 32 semanas (borrador) |
+| `4M-ciencias-salud` | 2027: 4 unidades, 32 semanas (borrador) |
 | `5B-biologia` | 2027: 2 unidades, 36 semanas (borrador) |
 | `5B-fisica` | 2027: 2 unidades, 36 semanas (borrador) |
 | `6B-biologia` | 2027: 2 unidades, 36 semanas (borrador) |

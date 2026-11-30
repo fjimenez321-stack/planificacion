@@ -65,6 +65,7 @@ Código de curso: `<nivel><M|B>-<asignatura>`, por ejemplo `2M-fisica`, `1M-biol
 | 6B | Programa CN 6° básico (2012) | `6B-biologia`, `6B-fisica` (separado por ejes) |
 | 3M | Programa Biología de los Ecosistemas 3° o 4° medio (2021) | `3M-biologia-ecosistemas` (indicadores por actividad; ver `programas/3M/oa.md`) |
 | 4M | Programa Física 3° o 4° medio, Formación Diferenciada (2021) | `4M-fisica` (indicadores por actividad; ver `programas/4M/oa.md`) |
+| 4M-salud | Programa Ciencias de la Salud 3° o 4° medio, Formación Diferenciada (2021) | `4M-ciencias-salud` (indicadores por actividad; PDF pendiente de subir, ver `programas/4M-salud/oa.md`) |
 
 Las unidades del programa son una **propuesta** del Mineduc. Felipe puede reordenarlas, pero todos los OA del año deben quedar cubiertos.
 Para planificar actividades, revisa primero las "Sugerencias de actividades" y los "Ejemplos de evaluación" del PDF (`pdftotext -layout`). Adáptalos; no los copies enteros.

@@ -1,0 +1,105 @@
+# Cuarto Medio · Ciencias de la Salud (Formación Diferenciada) · 2027 — borrador; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD III: Genética y salud'
+  profesor: Felipe Jiménez
+  curso: Cuarto Medio
+  asignatura: Ciencias de la Salud
+  mes: Julio a septiembre
+proposito: Esta unidad busca que los estudiantes expliquen cómo la información genética y los factores ambientales
+  interactúan para determinar patologías y condiciones de salud, comprendiendo la expresión génica, las mutaciones
+  y la epigenética, y reflexionando sobre las implicancias personales y sociales de las condiciones genéticas.
+objetivos:
+- oa: OA2
+  texto: Explicar cómo la interacción entre genoma y ambiente determina patologías y condiciones de la salud humana.
+duracion: 8 semanas
+semanas:
+- semana: 1
+  oa:
+  - OA2
+  tema: ADN, cromatina y replicación
+  actividades: 'Diagnóstico. Organización del ADN en cromatina y cromosomas. Historia del modelo de doble hélice (Franklin,
+    Watson y Crick) y modelo físico de la replicación semiconservativa con material simple.'
+  objetivos_especificos: Describir la estructura del ADN y el mecanismo de replicación a partir de modelos y de su
+    contexto histórico.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Modelo de replicación con preguntas guiadas (OA2-i1)
+- semana: 2
+  oa:
+  - OA2
+  tema: Expresión génica y anemia falciforme
+  actividades: 'Actividad 1 del programa: transcripción y traducción con tabla del código genético; modelo de la secuencia
+    de hemoglobina normal y falciforme; relación entre el cambio de un nucleótido, la proteína y la enfermedad, su
+    historia y su tratamiento.'
+  objetivos_especificos: Explicar la relación entre gen, proteína y enfermedad genética usando el código genético.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Ejercicios de transcripción y traducción y ticket de salida (OA2-i2)
+- semana: 3
+  oa:
+  - OA2
+  tema: Mitosis, meiosis y anomalías cromosómicas
+  actividades: 'Actividad 2 del programa: mitosis y meiosis con modelos (plasticina o cartulinas); no disyunción
+    y su resultado. Lectura y armado de un cariotipo con trisomía del par 21.'
+  objetivos_especificos: Explicar el origen de una anomalía cromosómica a partir de los procesos de división celular.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Cariotipo armado con preguntas de análisis; Kahoot de cierre del bloque
+- semana: 4
+  oa:
+  - OA2
+  tema: Condiciones genéticas e inclusión social
+  actividades: 'Actividad 2 del programa: análisis de información sobre la trisomía 21 en Chile (esperanza de vida,
+    inclusión educativa y laboral). Argumento escrito con estructura AER sobre inclusión social. Presentación del proyecto
+    de la unidad (maqueta y presentación científica).'
+  objetivos_especificos: Analizar críticamente las implicancias de presentar ciertas condiciones genéticas y su relación
+    con la exclusión social.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: 'Evaluación N°1 (OA2): argumento AER escrito con rúbrica (OA2-i2, OA2-i3)'
+- semana: 5
+  oa:
+  - OA2
+  tema: Genotipo, ambiente y epigenética
+  actividades: 'Actividad 3 del programa: definición de fenotipo, genotipo y ambiente con estudios de gemelos idénticos
+    y de resistencia a infecciones. Mini clase de epigenética (metilación del ADN, modificación de histonas).'
+  objetivos_especificos: Describir la relación entre epigenética, fenotipo, genotipo y ambiente.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Organizador gráfico genotipo-ambiente-fenotipo (OA2-i4)
+- semana: 6
+  oa:
+  - OA2
+  tema: Evidencias del rol del ambiente en las patologías
+  actividades: 'Actividad 3 del programa: análisis de estudios sobre nutrición y epigenética (hambruna holandesa,
+    aterosclerosis, obesidad). Preguntas de selección múltiple tipo PAES sobre gráficos de los estudios. Avance del
+    proyecto.'
+  objetivos_especificos: Analizar evidencias de cómo factores ambientales regulan la expresión génica y contribuyen
+    a una patología.
+  bloom: Analizar
+  evaluacion_formativa: Análisis de estudio con preguntas tipo PAES (OA2-i5) y avance del proyecto con lista de cotejo
+- semana: 7
+  oa:
+  - OA2
+  tema: Cáncer de mama y ovario familiar
+  actividades: 'Actividad 4 del programa: análisis de una noticia sobre el cáncer de mama en Chile; genes BRCA1 y
+    BRCA2 y factores ambientales de riesgo; diseño de una campaña de prevención para la comunidad escolar.'
+  objetivos_especificos: Explicar cómo mutaciones heredadas y factores ambientales de riesgo interactúan en el origen
+    del cáncer de mama y ovario.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Campaña de prevención con lista de cotejo (OA2-i2, OA2-i5)
+- semana: 8
+  oa:
+  - OA2
+  tema: 'Evaluación: Genes, ambiente y cáncer'
+  actividades: 'Actividad de Evaluación del programa, como proyecto: maqueta de replicación o expresión génica y presentación
+    científica sobre un tipo de cáncer (eventos genéticos, factores ambientales de riesgo, datos de Chile y del mundo,
+    tratamiento). Cierre con semáforo pedagógico.'
+  objetivos_especificos: Explicar cómo la interacción entre genoma y ambiente origina el cáncer, con un modelo y datos.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: 'Evaluación N°2 (OA2): proyecto maqueta y presentación científica, coeficiente 2, rúbrica (OA2-i1,
+    OA2-i2, OA2-i5) y semáforo pedagógico'
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: La unidad parte de la estructura del ADN y la expresión génica (recordar, comprender, aplicar), analiza anomalías,
+    mutaciones y evidencias epigenéticas (analizar) y cierra con un argumento sobre inclusión y un proyecto sobre cáncer
+    (evaluar, crear). Mantiene el proyecto de maqueta con coeficiente 2 de 2026. Las vacaciones de invierno caen dentro
+    de esta unidad.

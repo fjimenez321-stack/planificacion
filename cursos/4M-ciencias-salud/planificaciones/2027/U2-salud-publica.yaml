@@ -1,0 +1,110 @@
+# Cuarto Medio · Ciencias de la Salud (Formación Diferenciada) · 2027 — borrador; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD II: Problemas en salud pública'
+  profesor: Felipe Jiménez
+  curso: Cuarto Medio
+  asignatura: Ciencias de la Salud
+  mes: Mayo y junio
+proposito: Esta unidad profundiza el concepto de salud a partir del análisis sistémico de problemas de salud pública
+  a escala local y global. Se espera que los estudiantes analicen indicadores de salud y factores protectores y de
+  riesgo, y que desarrollen habilidades para tomar decisiones informadas que prevengan enfermedades y promuevan la salud
+  en su comunidad.
+objetivos:
+- oa: OA1
+  texto: Analizar desde una perspectiva sistémica problemas complejos en materia de salud pública que afectan a la
+    sociedad a escala local y global, tales como transmisión de infecciones, consumo de drogas, infecciones de transmisión
+    sexual, desequilibrios alimentarios y enfermedades profesionales/laborales.
+duracion: 8 semanas
+semanas:
+- semana: 1
+  oa:
+  - OA1
+  tema: ¿Qué se entiende por salud?
+  actividades: 'Actividad 1 del programa: cada estudiante escribe su definición de salud, la contrasta con la de la
+    OMS y con fragmentos de prensa, y la reescribe pasando de una mirada biológica a una multidimensional. Mapa mental
+    de factores protectores y de riesgo.'
+  objetivos_especificos: Explicar la salud como un estado dinámico que relaciona aspectos físicos, mentales, sociales
+    y ambientales.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Definición inicial y final comparadas en la bitácora (OA1-i1)
+- semana: 2
+  oa:
+  - OA1
+  tema: Indicadores de salud
+  actividades: 'Actividad 2 del programa: investigación de indicadores básicos (esperanza de vida, mortalidad infantil,
+    incidencia, prevalencia, años de vida potencialmente perdidos). Guía de cálculo con datos del DEIS-MINSAL.'
+  objetivos_especificos: Calcular e interpretar indicadores básicos de salud poblacional.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Guía de cálculo de indicadores con retroalimentación
+- semana: 3
+  oa:
+  - OA1
+  tema: Determinantes sociales de la salud
+  actividades: 'Actividad 2 del programa: relación entre factores socioeconómicos e indicadores de salud por comuna
+    y región; comparación de Chile con países de Latinoamérica y la OCDE. Discusión: ¿por qué dos comunas vecinas
+    tienen distinta esperanza de vida?'
+  objetivos_especificos: Analizar patrones, tendencias y relaciones entre indicadores de salud y factores socioeconómicos.
+  bloom: Analizar
+  evaluacion_formativa: Tabla comparativa con conclusiones escritas (OA1-i3); Kahoot de cierre del bloque
+- semana: 4
+  oa:
+  - OA1
+  tema: Problemas complejos de salud pública en Chile
+  actividades: 'Actividad 3 del programa: estaciones con datos de la Encuesta Nacional de Salud y otras encuestas
+    (obesidad y malnutrición, consumo de drogas, ITS, infecciones respiratorias, enfermedades laborales). Cada grupo
+    modela su problema como sistema (causas, factores de riesgo, consecuencias) y discute los límites del método de
+    encuesta y el consentimiento informado.'
+  objetivos_especificos: Analizar desde una perspectiva sistémica un problema de salud pública, usando datos poblacionales
+    y reconociendo sus límites.
+  bloom: Analizar
+  evaluacion_formativa: 'Evaluación N°1 (OA1): análisis escrito de un problema de salud pública con datos, rúbrica
+    (OA1-i2, OA1-i3)'
+- semana: 5
+  oa:
+  - OA1
+  tema: 'Promoción de la salud: diagnóstico'
+  actividades: 'Actividad 4 del programa: los equipos eligen un problema de salud de una comunidad pequeña (un curso
+    o el colegio), diseñan y aplican una encuesta de diagnóstico y definen un indicador que puedan medir antes y después
+    de intervenir. Sin datos personales identificables.'
+  objetivos_especificos: Diseñar un diagnóstico de salud local a partir de indicadores y factores de riesgo y protectores.
+  bloom: Aplicar / Crear
+  evaluacion_formativa: Encuesta e indicador revisados con lista de cotejo
+- semana: 6
+  oa:
+  - OA1
+  tema: 'Promoción de la salud: intervención'
+  actividades: 'Actividad 4 del programa: los equipos implementan su intervención (campaña, taller breve, material
+    gráfico o redes del colegio) y registran el proceso en la bitácora de equipo.'
+  objetivos_especificos: Implementar una estrategia de promoción de la salud basada en el diagnóstico.
+  bloom: Crear
+  evaluacion_formativa: Bitácora de equipo con retroalimentación (OA1-i5)
+- semana: 7
+  oa:
+  - OA1
+  tema: 'Promoción de la salud: resultados'
+  actividades: 'Actividad 4 del programa: segunda medición del indicador, comparación antes y después, y presentación
+    del proyecto con una propuesta de política o campaña escalable.'
+  objetivos_especificos: Argumentar la necesidad de políticas y campañas de promoción de la salud a partir de los resultados
+    de su intervención.
+  bloom: Evaluar
+  evaluacion_formativa: 'Evaluación N°2 (OA1): presentación del proyecto de promoción con rúbrica (OA1-i4, OA1-i5)'
+- semana: 8
+  oa:
+  - OA1
+  tema: 'Evaluación: VIH/sida, un problema de salud pública'
+  actividades: 'Actividad de Evaluación del programa: análisis de datos de VIH/sida en Chile (aumento de casos, testeo,
+    uso de condón) y ensayo sobre la responsabilidad individual y colectiva en salud pública. Cierre con semáforo
+    pedagógico.'
+  objetivos_especificos: Evaluar un problema de salud pública integrando su dimensión biológica, social y de política
+    pública.
+  bloom: Evaluar
+  evaluacion_formativa: 'Evaluación N°3 (OA1): ensayo con rúbrica (OA1-i1, OA1-i2, OA1-i3) y semáforo pedagógico'
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: La unidad va de la definición de salud y el cálculo de indicadores (comprender, aplicar) al análisis sistémico
+    de problemas con datos reales (analizar), y termina con un proyecto de promoción diseñado, aplicado y evaluado
+    por los estudiantes (crear, evaluar). La planificación 2026 de esta unidad repetía los OA3 y OA4; en 2027 trabaja
+    el OA1, como indica el programa.

@@ -1,0 +1,596 @@
+{
+ "nivel": "3° o 4° Medio",
+ "asignatura": "Ciencias de la Salud (Formación Diferenciada)",
+ "fuente": "Programa de Estudio Ciencias de la Salud 3° o 4° medio, Formación Diferenciada (Mineduc, Unidad de Currículum y Evaluación, febrero 2021; aprobado por Decreto Exento N°496 de 2020)",
+ "url": "https://www.curriculumnacional.cl/605/articles-140139_programa.pdf",
+ "habilidades": [
+  {
+   "oa": "OAa",
+   "texto": "Formular preguntas y problemas sobre tópicos científicos de interés, a partir de la observación de fenómenos y/o la exploración de diversas fuentes."
+  },
+  {
+   "oa": "OAb",
+   "texto": "Planificar y desarrollar investigaciones que permitan recoger evidencias y contrastar hipótesis, con apoyo de herramientas tecnológicas y matemáticas."
+  },
+  {
+   "oa": "OAc",
+   "texto": "Describir patrones, tendencias y relaciones entre datos, información y variables."
+  },
+  {
+   "oa": "OAd",
+   "texto": "Analizar las relaciones entre las partes de un sistema en fenómenos y problemas de interés, a partir de tablas, gráficos, diagramas y modelos."
+  },
+  {
+   "oa": "OAe",
+   "texto": "Construir, usar y comunicar argumentos científicos."
+  },
+  {
+   "oa": "OAf",
+   "texto": "Desarrollar y usar modelos basados en evidencia, para predecir y explicar mecanismos y fenómenos naturales."
+  },
+  {
+   "oa": "OAg",
+   "texto": "Diseñar proyectos para encontrar soluciones a problemas, usando la imaginación y la creatividad."
+  },
+  {
+   "oa": "OAh",
+   "texto": "Evaluar la validez de información proveniente de diversas fuentes, distinguiendo entre evidencia científica e interpretación, y analizar sus alcances y limitaciones."
+  },
+  {
+   "oa": "OAi",
+   "texto": "Analizar críticamente implicancias sociales, económicas, éticas y ambientales de problemas relacionados con controversias públicas que involucran ciencia y tecnología."
+  }
+ ],
+ "unidades": [
+  {
+   "eje": "Ciencias de la Salud",
+   "unidad": 1,
+   "nombre": "Salud, sociedad y estilos de vida",
+   "semanas_programa": 10,
+   "oa": [
+    {
+     "oa": "OA3",
+     "texto": "Analizar relaciones causales entre los estilos de vida y la salud humana integral a través de sus efectos sobre el metabolismo, la energética celular, la fisiología y la conducta.",
+     "indicadores": [
+      {
+       "id": "OA3-i1",
+       "texto": "Distinguen aspectos físicos, mentales y sociales de la salud humana integral.",
+       "origen": [
+        "Actividad 1"
+       ]
+      },
+      {
+       "id": "OA3-i2",
+       "texto": "Formulan preguntas y problemas acerca de la salud humana y los factores que influyen en ella, como el sueño, la alimentación, el consumo de sustancias y la actividad física.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA3-i3",
+       "texto": "Explican cómo el consumo o abuso de sustancias afecta el bienestar psicosocial y la conducta de las personas.",
+       "origen": [
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA3-i4",
+       "texto": "Analizan críticamente las implicancias éticas, sociales, económicas y ambientales de diferentes estilos de vida.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA3-i5",
+       "texto": "Relacionan estilos de vida con el metabolismo y la energética celular.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA3-i6",
+       "texto": "Argumentan que adoptar conductas para el cuidado de la salud integral de las personas es de responsabilidad compartida entre el individuo y el entorno social.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3"
+       ]
+      }
+     ]
+    },
+    {
+     "oa": "OA4",
+     "texto": "Investigar y comunicar la relación entre la calidad del aire, las aguas y los suelos con la salud humana, así como los mecanismos biológicos subyacentes.",
+     "indicadores": [
+      {
+       "id": "OA4-i1",
+       "texto": "Describen contaminantes presentes en la realidad local que afectan la salud humana.",
+       "origen": [
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA4-i2",
+       "texto": "Explican los efectos de contaminantes ambientales del aire, aguas y suelos sobre la salud, y describen los mecanismos subyacentes en los ámbitos sistémico, celular y molecular.",
+       "origen": [
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA4-i3",
+       "texto": "Evalúan implicancias éticas, sociales, ambientales y económicas de los problemas de salud asociados a la exposición de las personas a contaminantes ambientales.",
+       "origen": [
+        "Actividad 4"
+       ]
+      }
+     ]
+    }
+   ],
+   "habilidades": [
+    "OAa",
+    "OAc",
+    "OAd",
+    "OAe",
+    "OAi"
+   ],
+   "actividades": [
+    {
+     "n": 1,
+     "tipo": "actividad",
+     "titulo": "Efectos del sueño y el estrés en el comportamiento y salud de las personas",
+     "oa": [
+      "OA3",
+      "OAa",
+      "OAc",
+      "OAe"
+     ],
+     "horas": 10
+    },
+    {
+     "n": 2,
+     "tipo": "actividad",
+     "titulo": "Efectos del consumo y el abuso de drogas y sustancias sobre la salud mental y conductual de las personas",
+     "oa": [
+      "OA3",
+      "OAc",
+      "OAd"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 3,
+     "tipo": "actividad",
+     "titulo": "Metabolismo y energética celular",
+     "oa": [
+      "OA3",
+      "OAc",
+      "OAe"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 4,
+     "tipo": "actividad",
+     "titulo": "Efectos de contaminantes ambientales sobre la salud de las personas",
+     "oa": [
+      "OA4",
+      "OAc",
+      "OAe",
+      "OAi"
+     ],
+     "horas": 12
+    },
+    {
+     "n": null,
+     "tipo": "evaluacion",
+     "titulo": "Estilos de vida y prácticas que afectan la salud",
+     "oa": [
+      "OA3",
+      "OA4",
+      "OAa",
+      "OAc",
+      "OAd",
+      "OAe",
+      "OAi"
+     ],
+     "horas": 5
+    }
+   ]
+  },
+  {
+   "eje": "Ciencias de la Salud",
+   "unidad": 2,
+   "nombre": "Problemas en salud pública",
+   "semanas_programa": 10,
+   "oa": [
+    {
+     "oa": "OA1",
+     "texto": "Analizar desde una perspectiva sistémica problemas complejos en materia de salud pública que afectan a la sociedad a escala local y global, tales como transmisión de infecciones, consumo de drogas, infecciones de transmisión sexual, desequilibrios alimentarios y enfermedades profesionales/laborales.",
+     "indicadores": [
+      {
+       "id": "OA1-i1",
+       "texto": "Analizan la salud de las personas como un estado dinámico, relacionando sus aspectos físicos, mentales, sociales y ambientales.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1"
+       ]
+      },
+      {
+       "id": "OA1-i2",
+       "texto": "Describen la complejidad de problemas en materia de salud pública, en casos como transmisión de agentes infecciosos, ITS, desequilibrios alimentarios, consumo de drogas y enfermedades ocupacionales.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2",
+        "Actividad 3",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA1-i3",
+       "texto": "Analizan alcances y limitaciones de datos provenientes de indicadores de salud poblacional respecto de problemas de salud pública contingentes, y describen patrones, tendencias y relaciones entre ellos.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2",
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA1-i4",
+       "texto": "Argumentan la necesidad de políticas y campañas para promover la salud, considerando la prevención y mitigación de problemas complejos en materia de salud pública.",
+       "origen": [
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA1-i5",
+       "texto": "Diseñan proyectos para promover la salud a partir de la observación de indicadores en contexto local, y proponen estrategias relacionadas con factores de riesgo y factores protectores de la salud.",
+       "origen": [
+        "Actividad 4"
+       ]
+      }
+     ]
+    }
+   ],
+   "habilidades": [
+    "OAa",
+    "OAc",
+    "OAd",
+    "OAe",
+    "OAg",
+    "OAh",
+    "OAi"
+   ],
+   "actividades": [
+    {
+     "n": 1,
+     "tipo": "actividad",
+     "titulo": "¿Qué se entiende por salud?",
+     "oa": [
+      "OA1",
+      "OAd",
+      "OAh"
+     ],
+     "horas": 8
+    },
+    {
+     "n": 2,
+     "tipo": "actividad",
+     "titulo": "Indicadores de salud",
+     "oa": [
+      "OA1",
+      "OAc",
+      "OAd",
+      "OAi"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 3,
+     "tipo": "actividad",
+     "titulo": "¿Cómo obtener y utilizar datos de salud poblacional?",
+     "oa": [
+      "OA1",
+      "OAc",
+      "OAd",
+      "OAe",
+      "OAg"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 4,
+     "tipo": "actividad",
+     "titulo": "Promoción de la salud",
+     "oa": [
+      "OA1",
+      "OAa",
+      "OAc",
+      "OAd",
+      "OAe",
+      "OAg",
+      "OAi"
+     ],
+     "horas": 12
+    },
+    {
+     "n": null,
+     "tipo": "evaluacion",
+     "titulo": "VIH/SIDA un problema de salud pública",
+     "oa": [
+      "OA1",
+      "OAc",
+      "OAd",
+      "OAe",
+      "OAi"
+     ],
+     "horas": 5
+    }
+   ]
+  },
+  {
+   "eje": "Ciencias de la Salud",
+   "unidad": 3,
+   "nombre": "Genética y salud",
+   "semanas_programa": 10,
+   "oa": [
+    {
+     "oa": "OA2",
+     "texto": "Explicar cómo la interacción entre genoma y ambiente determina patologías y condiciones de la salud humana.",
+     "indicadores": [
+      {
+       "id": "OA2-i1",
+       "texto": "Analizan los mecanismos de replicación del ADN, a partir de modelos de su estructura, considerando aportes relevantes de científicos en su contexto histórico.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA2-i2",
+       "texto": "Explican la relación entre gen, proteína y enfermedades genéticas, y argumentan sobre la importancia de la universalidad del código genético en el contexto de las mutaciones.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 2",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA2-i3",
+       "texto": "Analizan críticamente las implicancias de presentar ciertas condiciones genéticas y lo relacionan con controversias de exclusión social.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA2-i4",
+       "texto": "Describen la relación entre epigenética, fenotipo, genotipo y ambiente.",
+       "origen": [
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA2-i5",
+       "texto": "Explican los mecanismos que regulan la expresión génica, y analizan las relaciones entre factores ambientales de riesgo y el origen de patologías o condiciones genéticas hereditarias.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3",
+        "Actividad 4"
+       ]
+      }
+     ]
+    }
+   ],
+   "habilidades": [
+    "OAa",
+    "OAc",
+    "OAd",
+    "OAe",
+    "OAf",
+    "OAg",
+    "OAh",
+    "OAi"
+   ],
+   "actividades": [
+    {
+     "n": 1,
+     "tipo": "actividad",
+     "titulo": "Expresión génica y anemia falciforme",
+     "oa": [
+      "OA2",
+      "OAa",
+      "OAd",
+      "OAf"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 2,
+     "tipo": "actividad",
+     "titulo": "Anomalías cromosómicas y mutaciones: el caso de la trisomía del par 21",
+     "oa": [
+      "OA2",
+      "OAc",
+      "OAe"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 3,
+     "tipo": "actividad",
+     "titulo": "Rol del ambiente en la expresión de patologías",
+     "oa": [
+      "OA2",
+      "OAe",
+      "OAh"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 4,
+     "tipo": "actividad",
+     "titulo": "Cáncer de mama y ovario familiar",
+     "oa": [
+      "OA2",
+      "OAg",
+      "OAh",
+      "OAi"
+     ],
+     "horas": 10
+    },
+    {
+     "n": null,
+     "tipo": "evaluacion",
+     "titulo": "Genes, ambiente y cáncer",
+     "oa": [
+      "OA2",
+      "OAc",
+      "OAd",
+      "OAe",
+      "OAf",
+      "OAi"
+     ],
+     "horas": 6
+    }
+   ]
+  },
+  {
+   "eje": "Ciencias de la Salud",
+   "unidad": 4,
+   "nombre": "Ciencia y tecnología al servicio de la salud",
+   "semanas_programa": 8,
+   "oa": [
+    {
+     "oa": "OA5",
+     "texto": "Evaluar cómo el desarrollo científico y tecnológico a través de innovaciones en biotecnología, nanomedicina, medicina nuclear, imagenología, farmacología, entre otras, influyen en la calidad de vida de las personas.",
+     "indicadores": [
+      {
+       "id": "OA5-i1",
+       "texto": "Formulan preguntas y problemas sobre aplicaciones científico-tecnológicas en medicina, a partir de la investigación de innovaciones médicas.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA5-i2",
+       "texto": "Describen, mediante el uso de modelos y evidencias, cómo diversas innovaciones científico-tecnológicas han ayudado a mejorar el área médica a través del tiempo.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 2",
+        "Actividad 3",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA5-i3",
+       "texto": "Argumentan sobre el rol de instituciones públicas y privadas para el financiamiento de proyectos de investigación e innovación en ciencia y tecnología.",
+       "origen": [
+        "Actividad 1"
+       ]
+      },
+      {
+       "id": "OA5-i4",
+       "texto": "Explican cómo la ciencia y la tecnología favorecen que otras disciplinas tengan un potencial beneficio sobre la salud de las personas.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1"
+       ]
+      },
+      {
+       "id": "OA5-i5",
+       "texto": "Analizan críticamente implicancias sociales, económicas, éticas y médicas del uso de vacunas en la población como innovación biotecnológica a lo largo de la historia.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA5-i6",
+       "texto": "Analizan alcances y limitaciones de innovaciones científico-tecnológicas, relacionan sus diversas implicancias y consideran los beneficios y perjuicios para la salud y el bienestar de las personas.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2",
+        "Actividad 3",
+        "Actividad 4"
+       ]
+      }
+     ]
+    }
+   ],
+   "habilidades": [
+    "OAa",
+    "OAe",
+    "OAf",
+    "OAh",
+    "OAi"
+   ],
+   "actividades": [
+    {
+     "n": 1,
+     "tipo": "actividad",
+     "titulo": "Ciencia y tecnología en la sociedad",
+     "oa": [
+      "OA5",
+      "OAh",
+      "OAi"
+     ],
+     "horas": 10
+    },
+    {
+     "n": 2,
+     "tipo": "actividad",
+     "titulo": "Vacunas made in Chile",
+     "oa": [
+      "OA5",
+      "OAe",
+      "OAi"
+     ],
+     "horas": 10
+    },
+    {
+     "n": 3,
+     "tipo": "actividad",
+     "titulo": "Tecno-diabetes",
+     "oa": [
+      "OA5",
+      "OAa",
+      "OAf"
+     ],
+     "horas": 10
+    },
+    {
+     "n": 4,
+     "tipo": "actividad",
+     "titulo": "Innovaciones tecnológicas en VPH",
+     "oa": [
+      "OA5",
+      "OAi"
+     ],
+     "horas": 10
+    },
+    {
+     "n": null,
+     "tipo": "evaluacion",
+     "titulo": "Ciencia, tecnología y salud en Chile",
+     "oa": [
+      "OA5",
+      "OAa",
+      "OAe",
+      "OAf",
+      "OAh",
+      "OAi"
+     ],
+     "horas": 6
+    }
+   ]
+  }
+ ]
+}
