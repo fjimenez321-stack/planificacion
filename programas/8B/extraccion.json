@@ -1,0 +1,37 @@
+{
+ "pdf": "programas/8B/fuente/programa.pdf",
+ "basico": false,
+ "unidades": [
+  {
+   "n": 1,
+   "pages": [
+    83,
+    84
+   ]
+  },
+  {
+   "n": 2,
+   "pages": [
+    123,
+    124
+   ]
+  },
+  {
+   "n": 3,
+   "pages": [
+    161,
+    162,
+    163,
+    164
+   ]
+  },
+  {
+   "n": 4,
+   "pages": [
+    218,
+    219,
+    220
+   ]
+  }
+ ]
+}

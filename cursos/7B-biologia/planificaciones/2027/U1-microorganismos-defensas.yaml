@@ -1,0 +1,185 @@
+# Séptimo Básico · Biología · 2027 — generado desde el borrador anual; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD I: Microorganismos y barreras defensivas del cuerpo humano'
+  profesor: Felipe Jiménez
+  curso: Séptimo Básico
+  asignatura: Biología
+  mes: Marzo a julio
+proposito: Comparar con modelos virus, bacterias y hongos, investigar su rol en la biotecnología y explicar
+  las barreras defensivas del cuerpo humano, valorando las vacunas y las medidas de prevención.
+objetivos:
+- oa: OA5
+  texto: 'Comparar, usando modelos, microorganismos como virus, bacterias y hongos, en relación con: •
+    Características estructurales (tamaño, forma y estructuras). • Características comunes de los seres
+    vivos (alimentación, reproducción, respiración, etc.). • Efectos sobre la salud humana (positivos
+    y negativos).'
+- oa: OA6
+  texto: 'Investigar y explicar el rol de microorganismos (bacterias y hongos) en la biotecnología, como
+    en la: • Descontaminación ambiental. • Producción de alimentos y fármacos. • Obtención del cobre.
+    • Generación de metano.'
+- oa: OA4
+  texto: 'Desarrollar modelos que expliquen las barreras defensivas (primaria, secundaria y terciaria)
+    del cuerpo humano, considerando: • Agentes patógenos como escherichia coli y el virus de la gripe.
+    • Uso de vacunas contra infecciones comunes (influenza y meningitis, entre otras). • Alteraciones
+    en sus respuestas como en las alergias, las enfermedades autoinmunes y los rechazos a trasplantes
+    de órganos.'
+duracion: 17 semanas (34 horas pedagógicas)
+semanas:
+- semana: 1
+  oa:
+  - OA5
+  tema: ¿Qué es un microorganismo?
+  actividades: 'Diagnóstico: dibujo de «un microbio». Placas con agar o pan húmedo expuestas en distintos
+    lugares del colegio (registro semanal).'
+  objetivos_especificos: Reconocer ideas previas sobre los microorganismos.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Ticket de salida
+- semana: 2
+  oa:
+  - OA5
+  tema: Células procariontes y eucariontes
+  actividades: Observación al microscopio de levaduras y yogur; modelos de célula procarionte y eucarionte
+    con tamaños comparados.
+  objetivos_especificos: Comparar células procariontes y eucariontes.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Tabla comparativa
+- semana: 3
+  oa:
+  - OA5
+  tema: Bacterias y hongos
+  actividades: Resultados de las placas de la semana 1; forma, tamaño y estructuras de bacterias y hongos.
+    Teoría endosimbiótica de Lynn Margulis.
+  objetivos_especificos: Caracterizar bacterias y hongos y su relación evolutiva.
+  bloom: Analizar
+  evaluacion_formativa: Registro de observaciones
+- semana: 4
+  oa:
+  - OA5
+  tema: ¿Están vivos los virus?
+  actividades: Debate guiado con las características de los seres vivos; modelo de la infección de un
+    virus a una célula (maqueta o animación).
+  objetivos_especificos: Discutir la definición de ser vivo con el contraejemplo de los virus.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Modelo de infección
+- semana: 5
+  oa:
+  - OA5
+  tema: Microorganismos y salud
+  actividades: 'Casos: infecciones comunes y su tratamiento (antibióticos, antivirales, antimicóticos);
+    microbiota y efectos positivos. Uso responsable de antibióticos.'
+  objetivos_especificos: Proponer recomendaciones para prevenir y tratar infecciones.
+  bloom: Aplicar / Evaluar
+  evaluacion_formativa: Afiche de recomendaciones
+- semana: 6
+  oa:
+  - OA5
+  tema: Evaluación OA5
+  actividades: Modelo comparativo de virus, bacteria y hongo en grupos y evaluación escrita.
+  objetivos_especificos: Evaluar la comparación de microorganismos.
+  bloom: Evaluar
+  evaluacion_formativa: Evaluación sumativa N°1 (OA5)
+- semana: 7
+  oa:
+  - OA6
+  tema: Microorganismos en los alimentos
+  actividades: 'Fermentación con levadura, azúcar y globo; elaboración de yogur. Variables: temperatura
+    y azúcar.'
+  objetivos_especificos: Explicar con evidencias el rol de los microorganismos en la industria alimentaria.
+  bloom: Aplicar
+  evaluacion_formativa: Informe de laboratorio breve
+- semana: 8
+  oa:
+  - OA6
+  tema: Fármacos y antibióticos
+  actividades: Historia de la penicilina (Fleming); producción de antibióticos e insulina con microorganismos.
+  objetivos_especificos: Investigar el rol de los microorganismos en la producción de fármacos.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Línea de tiempo
+- semana: 9
+  oa:
+  - OA6
+  tema: Biorremediación y biolixiviación
+  actividades: 'Casos chilenos: biolixiviación del cobre y tratamiento de aguas servidas; derrames de
+    petróleo.'
+  objetivos_especificos: Investigar la utilización biotecnológica de microorganismos en el ambiente y
+    la minería.
+  bloom: Analizar
+  evaluacion_formativa: Ficha de caso
+- semana: 10
+  oa:
+  - OA6
+  tema: 'Metano: ¿problema o energía?'
+  actividades: 'Biodigestor casero con restos orgánicos (botella y globo). Debate: metano como gas de
+    efecto invernadero y como fuente de energía.'
+  objetivos_especificos: Evaluar la generación de metano por bacterias.
+  bloom: Evaluar
+  evaluacion_formativa: Debate con pauta
+- semana: 11
+  oa:
+  - OA6
+  tema: Evaluación OA6
+  actividades: Presentación de una aplicación biotecnológica investigada en grupos.
+  objetivos_especificos: Evaluar la investigación sobre biotecnología.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: 'Evaluación sumativa N°2 (OA6): presentación con rúbrica'
+- semana: 12
+  oa:
+  - OA4
+  tema: ¿Por qué no nos enfermamos siempre?
+  actividades: 'Análisis de un caso de exposición a un patógeno: deducir la existencia de un sistema de
+    defensa.'
+  objetivos_especificos: Deducir la existencia de un sistema de defensa en el cuerpo humano.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Ticket de salida
+- semana: 13
+  oa:
+  - OA4
+  tema: Barreras primaria y secundaria
+  actividades: 'Modelos: piel, mucosas y cilios (gel y polvo), pH del estómago (indicador de repollo);
+    fagocitosis representada por macrófagos y neutrófilos.'
+  objetivos_especificos: Explicar el funcionamiento de las barreras primaria y secundaria con modelos.
+  bloom: Aplicar
+  evaluacion_formativa: Modelo explicado
+- semana: 14
+  oa:
+  - OA4
+  tema: Respuesta inmune
+  actividades: 'Linfocitos T y B y anticuerpos: modelo llave-cerradura con piezas. Simulación de contagio
+    silencioso (intercambio de vasos con agua y bicarbonato).'
+  objetivos_especificos: Describir la respuesta inmune y modelar el contagio silencioso.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Registro de simulación
+- semana: 15
+  oa:
+  - OA4
+  tema: Vacunas
+  actividades: Datos del calendario de vacunación del Minsal y casos de sarampión e influenza. Fuentes
+    confiables vs. desinformación.
+  objetivos_especificos: Argumentar los beneficios de las vacunas a partir de fuentes confiables.
+  bloom: Evaluar
+  evaluacion_formativa: Argumento escrito
+- semana: 16
+  oa:
+  - OA4
+  tema: Alteraciones de la respuesta inmune
+  actividades: 'Casos: alergias, enfermedades autoinmunes y rechazo a trasplantes.'
+  objetivos_especificos: Examinar la respuesta inmune en alergias, autoinmunidad y trasplantes.
+  bloom: Analizar
+  evaluacion_formativa: Ficha de casos
+- semana: 17
+  oa:
+  - OA4
+  - OA5
+  - OA6
+  tema: Evaluación OA4 y cierre
+  actividades: Modelo integrado de las tres barreras defensivas y evaluación escrita del OA4.
+  objetivos_especificos: Evaluar los aprendizajes de la unidad.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: Evaluación sumativa N°3 (OA4)
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: la unidad pasa de comparar microorganismos a usarlos (biotecnología) y luego a modelar cómo el
+    cuerpo se defiende de ellos; cada ciclo termina en evaluar o crear.

@@ -1,0 +1,219 @@
+# Séptimo Básico · Física · 2027 — generado desde el borrador anual; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD II: Fuerza y ciencias de la Tierra'
+  profesor: Felipe Jiménez
+  curso: Séptimo Básico
+  asignatura: Física
+  mes: Julio a diciembre
+proposito: Investigar los efectos de las fuerzas y de la presión en situaciones cotidianas, y explicar
+  con modelos la tectónica de placas, la actividad volcánica, el ciclo de las rocas y la dinámica del
+  clima, con énfasis en el contexto geológico de Chile.
+objetivos:
+- oa: OA7
+  texto: Planificar y conducir una investigación experimental para proveer evidencias que expliquen los
+    efectos de las fuerzas gravitacional, de roce y elástica, entre otras, en situaciones cotidianas.
+- oa: OA8
+  texto: 'Explorar y describir cualitativamente la presión, considerando sus efectos en: • Sólidos, como
+    en herramientas mecánicas. • Líquidos, como en máquinas hidráulicas. • Gases, como en la atmósfera.'
+- oa: OA9
+  texto: Explicar, con el modelo de la tectónica de placas, los patrones de distribución de la actividad
+    geológica (volcanes y sismos), los tipos de interacción entre las placas (convergente, divergente
+    y transformante) y su importancia en la teoría de la deriva continental.
+- oa: OA10
+  texto: Explicar, sobre la base de evidencias y por medio de modelos, la actividad volcánica y sus consecuencias
+    en la naturaleza y la sociedad.
+- oa: OA11
+  texto: Crear modelos que expliquen el ciclo de las rocas, la formación y modificación de las rocas ígneas,
+    metamórficas y sedimentarias, en función de la temperatura, la presión y la erosión.
+- oa: OA12
+  texto: Demostrar, por medio de modelos, que comprenden que el clima en la Tierra, tanto local como global,
+    es dinámico y se produce por la interacción de múltiples variables, como la presión, la temperatura
+    y la humedad atmosférica, la circulación de la atmósfera y del agua, la posición geográfica, la rotación
+    y la traslación de la Tierra.
+duracion: 19 semanas (38 horas pedagógicas)
+semanas:
+- semana: 1
+  oa:
+  - OA7
+  tema: Fuerzas en lo cotidiano
+  actividades: 'Diagnóstico: empujar, tirar, caer. Diagramas de fuerzas sobre objetos del aula; fuerza
+    de gravedad y peso.'
+  objetivos_especificos: Identificar la fuerza de gravedad y otras fuerzas en situaciones cotidianas.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Ticket de salida
+- semana: 2
+  oa:
+  - OA7
+  tema: Fuerza elástica y ley de Hooke
+  actividades: 'Resorte o elástico con masas (monedas en bolsa): tabla estiramiento–fuerza y gráfico.
+    PhET «Masas y resortes».'
+  objetivos_especificos: Aplicar la ley de Hooke a situaciones cotidianas.
+  bloom: Aplicar
+  evaluacion_formativa: Tabla y gráfico
+- semana: 3
+  oa:
+  - OA7
+  tema: Fuerza de roce
+  actividades: Dinamómetro casero arrastrando un bloque sobre lija, madera y vidrio; roce estático, cinético
+    y con el aire (paracaídas de papel).
+  objetivos_especificos: Describir la fuerza de roce y los factores de los que depende.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Informe de laboratorio breve
+- semana: 4
+  oa:
+  - OA7
+  tema: 'Investigación: fuerzas simultáneas'
+  actividades: Grupos planifican y conducen una investigación (pregunta, variables, predicción) sobre
+    fuerzas que actúan a la vez sobre un objeto.
+  objetivos_especificos: Comprobar experimentalmente predicciones sobre fuerzas simultáneas.
+  bloom: Analizar / Crear
+  evaluacion_formativa: 'Evaluación sumativa N°1 (OA7): informe con rúbrica'
+- semana: 5
+  oa:
+  - OA8
+  tema: Presión en sólidos
+  actividades: Plasticina y objetos con distinta área de apoyo; clavos, cuchillos y raquetas de nieve.
+    P = F/A con ejemplos simples.
+  objetivos_especificos: Explicar la presión entre sólidos en función de la fuerza y el área.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Guía de ejercicios
+- semana: 6
+  oa:
+  - OA8
+  tema: Presión en líquidos
+  actividades: Botella con agujeros a distintas alturas; jeringas conectadas como prensa hidráulica; empuje
+    con un objeto en agua.
+  objetivos_especificos: Explicar la presión hidrostática, el empuje y las máquinas hidráulicas.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Registro de observaciones
+- semana: 7
+  oa:
+  - OA8
+  tema: Presión en gases y en el cuerpo
+  actividades: 'Lata que colapsa, ventosa, barómetro casero; presurización de aviones. Presión sanguínea:
+    rangos normales y medición.'
+  objetivos_especificos: Describir la presión atmosférica y sanguínea y sus unidades e instrumentos.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Evaluación sumativa N°2 (OA7–OA8)
+- semana: 8
+  oa:
+  - OA9
+  tema: La Tierra por dentro
+  actividades: 'Modelo de capas (huevo duro, plasticina). Corrientes de convección: agua caliente con
+    colorante y aserrín.'
+  objetivos_especificos: Explicar que las corrientes convectivas del manto mueven las placas.
+  bloom: Comprender
+  evaluacion_formativa: Modelo rotulado
+- semana: 9
+  oa:
+  - OA9
+  tema: Placas y deriva continental
+  actividades: 'Rompecabezas de continentes (Wegener) y mapa de sismos y volcanes: Cinturón de Fuego.
+    Límites convergente, divergente y transformante con bloques de espuma.'
+  objetivos_especificos: Relacionar la deriva continental con la tectónica de placas y la distribución
+    de la actividad geológica.
+  bloom: Analizar
+  evaluacion_formativa: Mapa interpretado
+- semana: 10
+  oa:
+  - OA9
+  tema: Chile, país de placas
+  actividades: Subducción de Nazca bajo la Sudamericana; terremotos de 1960 y 2010 con datos del CSN.
+    Preparación ante sismos en el colegio.
+  objetivos_especificos: Explicar las consecuencias para Chile de la interacción de las placas.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Ficha de caso
+- semana: 11
+  oa:
+  - OA10
+  tema: 'Volcanes: estructura y formación'
+  actividades: Modelo de volcán en corte; tipos de erupción según viscosidad del magma (miel vs. agua
+    con bicarbonato).
+  objetivos_especificos: Describir la estructura de los volcanes y explicar su formación.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Modelo con rúbrica
+- semana: 12
+  oa:
+  - OA10
+  tema: Volcanes de Chile y riesgo
+  actividades: Arcos volcánicos; casos Villarrica y Calbuco (2015). Alerta, peligro y riesgo según Sernageomin.
+    Géiseres y geotermia (El Tatio).
+  objetivos_especificos: Evaluar efectos de la actividad volcánica y acciones de mitigación.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Evaluación sumativa N°3 (OA9–OA10)
+- semana: 13
+  oa:
+  - OA11
+  tema: Tipos de rocas
+  actividades: 'Colección de rocas del entorno (cerros de Villa Alemana, esteros): observación con lupa
+    y clasificación en ígneas, sedimentarias y metamórficas.'
+  objetivos_especificos: Caracterizar los tipos de rocas de la corteza terrestre.
+  bloom: Comprender
+  evaluacion_formativa: Tabla de clasificación
+- semana: 14
+  oa:
+  - OA11
+  tema: El ciclo de las rocas
+  actividades: 'Modelo con crayones raspados: presión (sedimentaria), calor y presión (metamórfica), fusión
+    (ígnea). Procesos endógenos y exógenos.'
+  objetivos_especificos: Explicar el ciclo de las rocas en función de la temperatura, la presión y la
+    erosión.
+  bloom: Aplicar / Crear
+  evaluacion_formativa: Diagrama del ciclo
+- semana: 15
+  oa:
+  - OA11
+  tema: Rocas, minerales y cambios
+  actividades: Cambios físicos y químicos en la formación de rocas; concentración de minerales y yacimientos
+    de cobre.
+  objetivos_especificos: Explicar la concentración y dispersión de materiales con el ciclo de las rocas.
+  bloom: Analizar
+  evaluacion_formativa: Evaluación sumativa N°4 (OA11)
+- semana: 16
+  oa:
+  - OA12
+  tema: Clima y tiempo atmosférico
+  actividades: Registro diario de temperatura, humedad y viento del colegio durante dos semanas; pronóstico
+    vs. clima.
+  objetivos_especificos: Explicar las diferencias entre clima y tiempo atmosférico.
+  bloom: Comprender
+  evaluacion_formativa: Registro meteorológico
+- semana: 17
+  oa:
+  - OA12
+  tema: Variables del clima
+  actividades: 'Latitud, altitud y corrientes: climas de Chile (Köppen) en mapa; ciclo del agua y radiación
+    UV con datos de índice UV.'
+  objetivos_especificos: Relacionar el clima con variables atmosféricas y no atmosféricas.
+  bloom: Analizar
+  evaluacion_formativa: Mapa de climas comentado
+- semana: 18
+  oa:
+  - OA12
+  tema: Fenómenos y cambio climático
+  actividades: El Niño y La Niña en la zona central; megasequía. Definición de cambio climático de la
+    CMNUCC y evidencias con datos de la DMC.
+  objetivos_especificos: Identificar evidencias que relacionan el clima con las acciones humanas.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Ficha de análisis de datos
+- semana: 19
+  oa:
+  - OA7
+  - OA8
+  - OA9
+  - OA10
+  - OA11
+  - OA12
+  tema: Evaluación OA12 y cierre
+  actividades: Modelo explicativo del clima local en grupos y evaluación escrita del OA12. Integración
+    de la unidad.
+  objetivos_especificos: Evaluar los aprendizajes de la unidad.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: Evaluación sumativa N°5 (OA12)
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: cada OA se trabaja de lo observable a lo explicado con modelos; la unidad cierra cada ciclo con
+    una evaluación y termina creando modelos del clima local.

@@ -1,0 +1,211 @@
+# Octavo Básico · Física · 2027 — generado desde el borrador anual; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD I: Electricidad y calor'
+  profesor: Felipe Jiménez
+  curso: Octavo Básico
+  asignatura: Física
+  mes: Marzo a julio
+proposito: Analizar las fuerzas eléctricas y las tecnologías de generación de energía eléctrica, comparar
+  experimentalmente circuitos en serie y en paralelo, y explicar el calor como transferencia de energía
+  térmica, con atención al uso seguro y eficiente de la energía en el hogar.
+objetivos:
+- oa: OA8
+  texto: 'Analizar las fuerzas eléctricas, considerando: • Los tipos de electricidad. • Los métodos de
+    electrización (fricción, contacto e inducción). • La planificación, conducción y evaluación de experimentos
+    para evidenciar las interacciones eléctricas. • La evaluación de los riesgos en la vida cotidiana
+    y las posibles soluciones.'
+- oa: OA9
+  texto: Investigar, explicar y evaluar las tecnologías que permiten la generación de energía eléctrica,
+    como ocurre en pilas o baterías, en paneles fotovoltaicos y en generadores (eólicos, hidroeléctricos
+    o nucleares, entre otros).
+- oa: OA10
+  texto: 'Analizar un circuito eléctrico domiciliario y comparar experimentalmente los circuitos eléctricos
+    en serie y en paralelo, en relación con la: • Energía eléctrica. • Diferencia de potencial. • Intensidad
+    de corriente. • Potencia eléctrica. • Resistencia eléctrica. • Eficiencia energética.'
+- oa: OA11
+  texto: 'Desarrollar modelos e investigaciones experimentales que expliquen el calor como un proceso
+    de transferencia de energía térmica entre dos o más cuerpos que están a diferentes temperaturas, o
+    entre una fuente térmica y un objeto, considerando: • Las formas en que se propaga (conducción, convección
+    y radiación). • Los efectos que produce (cambio de temperatura, deformación y cambio de estado, entre
+    otros). • La cantidad de calor cedida y absorbida en un proceso térmico. • Objetos tecnológicos que
+    protegen de altas o bajas temperaturas a seres vivos y objetos. • Su diferencia con la temperatura
+    (a nivel de sus partículas). • Mediciones de temperatura, usando termómetro y variadas escalas, como
+    Celsius, Kelvin y Fahrenheit, entre otras.'
+duracion: 19 semanas (38 horas pedagógicas)
+semanas:
+- semana: 1
+  oa:
+  - OA8
+  tema: Cargas eléctricas
+  actividades: 'Diagnóstico. Globo frotado con el pelo, peineta y papelitos: cuerpos cargados y neutros.'
+  objetivos_especificos: Explicar cuándo un cuerpo está cargado y cuándo está neutro.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Ticket de salida
+- semana: 2
+  oa:
+  - OA8
+  tema: Métodos de electrización
+  actividades: Frotación, contacto e inducción con electroscopio casero (frasco y papel aluminio). PhET
+    «Globos y electricidad estática».
+  objetivos_especificos: Explicar los métodos de electrización.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Registro de observaciones
+- semana: 3
+  oa:
+  - OA8
+  tema: Conductores y aislantes
+  actividades: Prueba de materiales con un circuito simple (pila, LED y cables); polarización.
+  objetivos_especificos: Diferenciar buenos y malos conductores de la electricidad.
+  bloom: Aplicar
+  evaluacion_formativa: Tabla de resultados
+- semana: 4
+  oa:
+  - OA8
+  tema: Interacciones eléctricas y seguridad
+  actividades: Grupos planifican un experimento sobre atracción y repulsión; rayos, pararrayos y malla
+    de tierra.
+  objetivos_especificos: Investigar interacciones eléctricas y proponer medidas de protección.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Evaluación sumativa N°1 (OA8)
+- semana: 5
+  oa:
+  - OA9
+  tema: Pilas y baterías
+  actividades: Pila de limones o papas; tipos de pilas, conexión en serie y en paralelo; reciclaje (Ley
+    REP).
+  objetivos_especificos: Identificar características de pilas y baterías y sus conexiones.
+  bloom: Aplicar
+  evaluacion_formativa: Informe de laboratorio breve
+- semana: 6
+  oa:
+  - OA9
+  tema: Imanes e inducción
+  actividades: Imanes naturales y artificiales; imán que se mueve dentro de una bobina conectada a un
+    LED o galvanómetro. PhET «Laboratorio de Faraday».
+  objetivos_especificos: Comprobar que el movimiento relativo de un imán y un conductor genera corriente.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Registro experimental
+- semana: 7
+  oa:
+  - OA9
+  tema: Centrales eléctricas en Chile
+  actividades: 'Matriz eléctrica de Chile con datos del Coordinador Eléctrico: termoeléctricas, hidroeléctricas,
+    eólicas, solares y geotérmicas.'
+  objetivos_especificos: Explicar cómo se genera electricidad en distintas centrales.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Ficha de análisis de datos
+- semana: 8
+  oa:
+  - OA9
+  tema: Debate energético
+  actividades: Paneles fotovoltaicos y autoconsumo; debate sobre ventajas y desventajas de fuentes de
+    energía (costos, impactos, uso).
+  objetivos_especificos: Evaluar tecnologías de generación eléctrica.
+  bloom: Evaluar
+  evaluacion_formativa: 'Evaluación sumativa N°2 (OA9): debate con rúbrica'
+- semana: 9
+  oa:
+  - OA10
+  tema: Circuito simple
+  actividades: Construcción de circuitos con pila, ampolletas, interruptor y cables; PhET «Kit de construcción
+    de circuitos».
+  objetivos_especificos: Explicar el funcionamiento de un circuito eléctrico simple.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Diagrama de circuito
+- semana: 10
+  oa:
+  - OA10
+  tema: Magnitudes eléctricas
+  actividades: Corriente, voltaje y resistencia con multímetro; ley de Ohm con problemas simples.
+  objetivos_especificos: Aplicar la ley de Ohm a circuitos simples.
+  bloom: Aplicar
+  evaluacion_formativa: Guía de ejercicios
+- semana: 11
+  oa:
+  - OA10
+  tema: Serie y paralelo
+  actividades: Predicción y verificación experimental del brillo de ampolletas en serie y en paralelo.
+  objetivos_especificos: Verificar experimentalmente predicciones sobre circuitos en serie y en paralelo.
+  bloom: Analizar
+  evaluacion_formativa: Informe de laboratorio
+- semana: 12
+  oa:
+  - OA10
+  tema: Potencia, energía y la cuenta de la luz
+  actividades: Etiquetas de artefactos (W, V); cálculo de consumo en kWh y su costo con una boleta real;
+    ley de Joule.
+  objetivos_especificos: Calcular potencia y energía eléctrica de artefactos domésticos.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Ficha de cálculo
+- semana: 13
+  oa:
+  - OA10
+  tema: Circuito domiciliario y eficiencia
+  actividades: 'Componentes del tablero: enchufes, interruptores, automáticos, diferencial y colores del
+    cableado. Etiqueta de eficiencia energética.'
+  objetivos_especificos: Analizar un circuito domiciliario y la eficiencia energética.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Evaluación sumativa N°3 (OA10)
+- semana: 14
+  oa:
+  - OA11
+  tema: Temperatura y sensación térmica
+  actividades: Tres recipientes (agua fría, tibia y caliente) para las manos; termómetros y escalas Celsius,
+    Kelvin y Fahrenheit.
+  objetivos_especificos: Medir temperatura y convertir entre escalas.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Guía de conversiones
+- semana: 15
+  oa:
+  - OA11
+  tema: Calor y temperatura
+  actividades: Modelo cinético-molecular; mezcla de agua a distintas temperaturas hasta el equilibrio
+    térmico.
+  objetivos_especificos: Diferenciar calor y temperatura con el modelo cinético-molecular.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Registro de datos
+- semana: 16
+  oa:
+  - OA11
+  tema: Formas de propagación
+  actividades: 'Estaciones: conducción (cuchara metálica y de madera), convección (agua con colorante),
+    radiación (latas negra y blanca al sol).'
+  objetivos_especificos: Explicar las formas de propagación del calor.
+  bloom: Aplicar
+  evaluacion_formativa: Ficha de estaciones
+- semana: 17
+  oa:
+  - OA11
+  tema: Efectos del calor
+  actividades: Dilatación (anillo y esfera, rieles), cambios de estado del hielo con curva de calentamiento;
+    calor específico.
+  objetivos_especificos: Describir los efectos del calor en la materia.
+  bloom: Analizar
+  evaluacion_formativa: Gráfico de calentamiento
+- semana: 18
+  oa:
+  - OA11
+  tema: Proteger del frío y del calor
+  actividades: 'Desafío: diseñar un contenedor que mantenga un cubo de hielo el mayor tiempo posible;
+    termos y aislación térmica de viviendas.'
+  objetivos_especificos: Proponer soluciones tecnológicas de protección térmica.
+  bloom: Crear
+  evaluacion_formativa: 'Evaluación sumativa N°4 (OA11): prototipo con rúbrica'
+- semana: 19
+  oa:
+  - OA8
+  - OA9
+  - OA10
+  - OA11
+  tema: Cierre de unidad
+  actividades: 'Resultados del desafío térmico y síntesis: energía eléctrica y térmica en el hogar.'
+  objetivos_especificos: Integrar los aprendizajes de la unidad.
+  bloom: Evaluar
+  evaluacion_formativa: Coevaluación
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: 'cada OA parte de un fenómeno observable y llega a evaluar o crear: experimento de interacciones,
+    debate energético, análisis de la cuenta de la luz y un prototipo de aislación térmica.'

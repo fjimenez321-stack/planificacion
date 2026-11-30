@@ -1,0 +1,195 @@
+# Séptimo Básico · Biología · 2027 — generado desde el borrador anual; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD II: Sexualidad y autocuidado'
+  profesor: Felipe Jiménez
+  curso: Séptimo Básico
+  asignatura: Biología
+  mes: Julio a diciembre
+proposito: Explicar los aspectos biológicos, afectivos y sociales de la sexualidad, la formación de un
+  nuevo individuo y las infecciones de transmisión sexual, promoviendo el autocuidado, el respeto mutuo
+  y la responsabilidad individual.
+objetivos:
+- oa: OA1
+  texto: 'Explicar los aspectos biológicos, afectivos y sociales que se integran en la sexualidad, considerando:
+    • Los cambios físicos que ocurren durante la pubertad. • La relación afectiva entre dos personas en
+    la intimidad y el respeto mutuo. • La responsabilidad individual.'
+- oa: OA2
+  texto: 'Explicar la formación de un nuevo individuo, considerando: • El ciclo menstrual (días fértiles,
+    menstruación y ovulación). • La participación de espermatozoides y ovocitos. • Métodos de control
+    de la natalidad. • La paternidad y la maternidad responsables.'
+- oa: OA3
+  texto: 'Describir, por medio de la investigación, las características de infecciones de transmisión
+    sexual (ITS), como sida y herpes, entre otras, considerando sus: • Mecanismos de transmisión. • Medidas
+    de prevención. • Síntomas generales. • Consecuencias y posibles secuelas.'
+duracion: 19 semanas (38 horas pedagógicas)
+semanas:
+- semana: 1
+  oa:
+  - OA1
+  tema: Acuerdos y diagnóstico
+  actividades: Normas de respeto para la unidad; buzón anónimo de preguntas. Diagnóstico escrito.
+  objetivos_especificos: Reconocer ideas previas sobre sexualidad.
+  bloom: Recordar
+  evaluacion_formativa: Ticket de salida
+- semana: 2
+  oa:
+  - OA1
+  tema: Dimensiones de la sexualidad
+  actividades: Organizador gráfico de las dimensiones física, biológica, afectiva y social; la sexualidad
+    en todas las etapas de la vida.
+  objetivos_especificos: Diferenciar los aspectos de la sexualidad.
+  bloom: Comprender
+  evaluacion_formativa: Organizador gráfico
+- semana: 3
+  oa:
+  - OA1
+  tema: Sistemas reproductores
+  actividades: 'Modelos y láminas de los sistemas reproductor femenino y masculino: estructuras y funciones.'
+  objetivos_especificos: Describir estructura y función de los sistemas reproductores.
+  bloom: Comprender
+  evaluacion_formativa: Lámina rotulada
+- semana: 4
+  oa:
+  - OA1
+  tema: Pubertad
+  actividades: 'Cambios físicos y emocionales: análisis de testimonios y gráfico de edades de inicio.
+    Hormonas en términos simples.'
+  objetivos_especificos: Interpretar la pubertad como una fase de la adolescencia.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Ficha de análisis
+- semana: 5
+  oa:
+  - OA1
+  tema: Relaciones afectivas y respeto
+  actividades: 'Casos de relaciones entre pares: consentimiento, respeto, presión de grupo y redes sociales.'
+  objetivos_especificos: Discutir sobre la responsabilidad individual y el respeto en las relaciones.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Pauta de discusión
+- semana: 6
+  oa:
+  - OA1
+  tema: Evaluación OA1
+  actividades: Evaluación escrita con análisis de un caso.
+  objetivos_especificos: Evaluar la comprensión de la sexualidad como aspecto integral.
+  bloom: Evaluar
+  evaluacion_formativa: Evaluación sumativa N°1 (OA1)
+- semana: 7
+  oa:
+  - OA2
+  tema: Gametos y fecundación
+  actividades: Modelo de espermatozoide y ovocito (escala y estructura); animación de la fecundación.
+  objetivos_especificos: Explicar el rol de los gametos en la fecundación.
+  bloom: Comprender
+  evaluacion_formativa: Modelo rotulado
+- semana: 8
+  oa:
+  - OA2
+  tema: Ciclo menstrual
+  actividades: Calendario de 28 días con fases, ovulación y días fértiles; gráfico de hormonas simplificado.
+  objetivos_especificos: Describir el ciclo menstrual y su relación con la reproducción.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Calendario completado
+- semana: 9
+  oa:
+  - OA2
+  tema: Embarazo y desarrollo
+  actividades: 'Del cigoto al nacimiento: línea de tiempo del desarrollo embrionario y fetal; cuidados
+    durante el embarazo.'
+  objetivos_especificos: Explicar la formación de un nuevo individuo.
+  bloom: Comprender
+  evaluacion_formativa: Línea de tiempo
+- semana: 10
+  oa:
+  - OA2
+  tema: Métodos de control de la natalidad
+  actividades: Clasificación de métodos naturales, de barrera y hormonales; mecanismo de acción y eficacia
+    con datos.
+  objetivos_especificos: Caracterizar los métodos de control de la natalidad y su mecanismo de acción.
+  bloom: Analizar
+  evaluacion_formativa: Tabla comparativa
+- semana: 11
+  oa:
+  - OA2
+  tema: Paternidad y maternidad responsables
+  actividades: Análisis de casos de embarazo adolescente y datos nacionales; proyecto de vida.
+  objetivos_especificos: Argumentar sobre la prevención del embarazo adolescente.
+  bloom: Evaluar
+  evaluacion_formativa: Argumento escrito
+- semana: 12
+  oa:
+  - OA2
+  tema: Evaluación OA2
+  actividades: Modelo explicativo del ciclo menstrual y la fecundación y evaluación escrita.
+  objetivos_especificos: Evaluar la explicación de la formación de un nuevo individuo.
+  bloom: Evaluar
+  evaluacion_formativa: Evaluación sumativa N°2 (OA2)
+- semana: 13
+  oa:
+  - OA3
+  tema: ¿Qué son las ITS?
+  actividades: 'Mitos y realidades (verdadero o falso con evidencia); agentes causales: virus, bacterias,
+    hongos y protozoos.'
+  objetivos_especificos: Identificar infecciones de transmisión sexual y aclarar mitos.
+  bloom: Comprender
+  evaluacion_formativa: Ticket de salida
+- semana: 14
+  oa:
+  - OA3
+  tema: Investigación de ITS
+  actividades: 'Grupos investigan una ITS (VIH, VPH, herpes, sífilis, gonorrea, clamidia) en fuentes del
+    Minsal: transmisión, síntomas, prevención y secuelas.'
+  objetivos_especificos: Investigar las características de las ITS.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Ficha de investigación
+- semana: 15
+  oa:
+  - OA3
+  tema: Mecanismos de contagio
+  actividades: Simulación de contagio con intercambio de líquidos e indicador; ¿quién inició la cadena?
+  objetivos_especificos: Explicar los mecanismos de contagio de las ITS.
+  bloom: Analizar
+  evaluacion_formativa: Registro de simulación
+- semana: 16
+  oa:
+  - OA3
+  tema: ITS y salud pública
+  actividades: 'Datos de VIH en Chile y otros países (ISP, ONUSIDA): gráficos y tendencias. Test de VIH
+    y Papanicolau.'
+  objetivos_especificos: Analizar evidencias del impacto de las ITS en la salud pública.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Ficha de análisis de datos
+- semana: 17
+  oa:
+  - OA3
+  tema: Prevención
+  actividades: Efectividad del preservativo con datos; demostración de uso correcto con modelo, a cargo
+    del docente o de un profesional del CESFAM.
+  objetivos_especificos: Evaluar medidas de prevención de las ITS.
+  bloom: Evaluar
+  evaluacion_formativa: Pauta de cotejo
+- semana: 18
+  oa:
+  - OA3
+  tema: Campaña de autocuidado
+  actividades: Grupos crean una pieza de campaña (afiche o cápsula) dirigida a su curso, basada en su
+    investigación.
+  objetivos_especificos: Comunicar medidas de autocuidado basadas en evidencia.
+  bloom: Crear
+  evaluacion_formativa: 'Evaluación sumativa N°3 (OA3): campaña con rúbrica'
+- semana: 19
+  oa:
+  - OA1
+  - OA2
+  - OA3
+  tema: Cierre de unidad
+  actividades: Respuesta a las preguntas del buzón anónimo; reflexión individual sobre autocuidado y respeto.
+  objetivos_especificos: Integrar los aprendizajes de la unidad.
+  bloom: Evaluar
+  evaluacion_formativa: Reflexión escrita
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: los tres OA se trabajan de comprender (dimensiones, gametos, ITS) a evaluar y crear (casos, campaña);
+    los temas sensibles se tratan con normas acordadas, un buzón anónimo y fuentes oficiales del Minsal.

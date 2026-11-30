@@ -1,0 +1,215 @@
+# Octavo Básico · Biología · 2027 — generado desde el borrador anual; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD II: Célula'
+  profesor: Felipe Jiménez
+  curso: Octavo Básico
+  asignatura: Biología
+  mes: Junio a diciembre
+proposito: Explicar cómo han evolucionado los modelos de la célula, relacionar sus estructuras con sus
+  funciones, describir experimentalmente la difusión y la osmosis y modelar las estructuras especializadas
+  de las plantas para el transporte de sustancias y el intercambio de gases.
+objetivos:
+- oa: OA1
+  texto: Explicar que los modelos de la célula han evolucionado sobre la base de evidencias, como las
+    aportadas por científicos como Hooke, Leeuwenhoek, Virchow, Schleiden y Schwann.
+- oa: OA2
+  texto: 'Desarrollar modelos que expliquen la relación entre la función de una célula y sus partes, considerando:
+    • Sus estructuras (núcleo, citoplasma, membrana celular, pared celular, vacuolas, mitocondria, cloroplastos,
+    entre otros). • Células eucariontes (animal y vegetal) y procariontes. • Tipos celulares (como intestinal,
+    muscular, nervioso, pancreático).'
+- oa: OA3
+  texto: Describir, por medio de la experimentación, los mecanismos de intercambio de partículas entre
+    la célula (en animales y plantas) y su ambiente por difusión y osmosis.
+- oa: OA4
+  texto: Crear modelos que expliquen que las plantas tienen estructuras especializadas para responder
+    a estímulos del medioambiente, similares a las del cuerpo humano, considerando los procesos de transporte
+    de sustancia e intercambio de gases.
+duracion: 21 semanas (42 horas pedagógicas)
+semanas:
+- semana: 1
+  oa:
+  - OA1
+  tema: ¿Qué es una célula?
+  actividades: 'Diagnóstico: dibujo de una célula. Observación de corcho al microscopio como lo hizo Hooke.'
+  objetivos_especificos: Caracterizar la célula como unidad estructural básica.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Ticket de salida
+- semana: 2
+  oa:
+  - OA1
+  tema: Historia del modelo celular
+  actividades: 'Línea de tiempo: Hooke, Leeuwenhoek, Schleiden, Schwann y Virchow; el microscopio como
+    tecnología que cambió el modelo.'
+  objetivos_especificos: Relacionar los aportes científicos y la tecnología con el modelo celular.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Línea de tiempo
+- semana: 3
+  oa:
+  - OA1
+  tema: La ciencia se revisa
+  actividades: 'Teoría celular: postulados y evidencias. Discusión: ¿por qué cambian los modelos científicos?'
+  objetivos_especificos: Explicar que el conocimiento científico está sujeto a revisión.
+  bloom: Analizar
+  evaluacion_formativa: 'Evaluación sumativa N°1 (OA1): ensayo breve'
+- semana: 4
+  oa:
+  - OA2
+  tema: Uso del microscopio
+  actividades: Partes y uso; preparación de epidermis de cebolla y mucosa bucal con tinción.
+  objetivos_especificos: Observar células vegetales y animales al microscopio.
+  bloom: Aplicar
+  evaluacion_formativa: Dibujo científico
+- semana: 5
+  oa:
+  - OA2
+  tema: Organelos y funciones
+  actividades: Modelo de «fábrica» o ciudad celular; núcleo, mitocondria, membrana y citoplasma.
+  objetivos_especificos: Asociar estructuras celulares con sus funciones.
+  bloom: Comprender
+  evaluacion_formativa: Organizador gráfico
+- semana: 6
+  oa:
+  - OA2
+  tema: Célula vegetal
+  actividades: 'Elodea al microscopio: cloroplastos, vacuola y pared celular.'
+  objetivos_especificos: Describir las funciones de estructuras propias de la célula vegetal.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Registro de observación
+- semana: 7
+  oa:
+  - OA2
+  tema: Eucariontes y procariontes
+  actividades: Comparación con modelos y yogur al microscopio; rol del núcleo y del material genético.
+  objetivos_especificos: Comparar células eucariontes y procariontes.
+  bloom: Analizar
+  evaluacion_formativa: Tabla comparativa
+- semana: 8
+  oa:
+  - OA2
+  tema: La vía de secreción
+  actividades: Modelo dinámico del retículo endoplásmico rugoso, el Golgi y las vesículas (estudiantes
+    como organelos).
+  objetivos_especificos: Modelar la vía exocítica de la célula.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Modelo explicado
+- semana: 9
+  oa:
+  - OA2
+  tema: Tipos celulares
+  actividades: 'Comparación de neurona, fibra muscular, célula intestinal, pancreática y de raíz: forma
+    y organelos según la función.'
+  objetivos_especificos: Comparar organelos en distintos tipos celulares.
+  bloom: Analizar
+  evaluacion_formativa: Ficha comparativa
+- semana: 10
+  oa:
+  - OA2
+  tema: Maqueta celular
+  actividades: Grupos construyen el modelo 3D de un tipo celular y explican la relación forma–función.
+  objetivos_especificos: Desarrollar un modelo que relacione estructura y función.
+  bloom: Crear
+  evaluacion_formativa: 'Evaluación sumativa N°2 (OA2): maqueta con rúbrica'
+- semana: 11
+  oa:
+  - OA3
+  tema: Partículas en movimiento
+  actividades: Té o colorante en agua fría y caliente; perfume en la sala. Concepto de difusión.
+  objetivos_especificos: Identificar el movimiento de partículas en fenómenos cotidianos.
+  bloom: Comprender
+  evaluacion_formativa: Ticket de salida
+- semana: 12
+  oa:
+  - OA3
+  tema: Osmosis
+  actividades: Papas o zanahorias en agua con y sin sal (masa antes y después); huevo sin cáscara en vinagre,
+    agua y jarabe.
+  objetivos_especificos: Obtener evidencias de la osmosis mediante experimentos.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Informe de laboratorio
+- semana: 13
+  oa:
+  - OA3
+  tema: La membrana plasmática
+  actividades: Modelo de mosaico fluido; transporte pasivo y activo, endocitosis y exocitosis.
+  objetivos_especificos: Relacionar el modelo de membrana con el transporte de sustancias.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Modelo rotulado
+- semana: 14
+  oa:
+  - OA3
+  tema: Osmosis en la vida diaria
+  actividades: 'Casos: suero fisiológico, conservas con sal o azúcar, lechuga mustia. Explicación con
+    el modelo.'
+  objetivos_especificos: Explicar la difusión y la osmosis en situaciones cotidianas.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Evaluación sumativa N°3 (OA3)
+- semana: 15
+  oa:
+  - OA4
+  tema: Plantas que responden
+  actividades: 'Observación de plantas del entorno: fototropismo (planta junto a la ventana) y respuesta
+    de la mimosa.'
+  objetivos_especificos: Deducir la presencia de estructuras especializadas que responden a estímulos.
+  bloom: Comprender
+  evaluacion_formativa: Registro de observación
+- semana: 16
+  oa:
+  - OA4
+  tema: Raíz y absorción de agua
+  actividades: Germinación en algodón para observar pelos absorbentes; apio en agua con colorante.
+  objetivos_especificos: Explicar la absorción de agua por osmosis en la raíz.
+  bloom: Aplicar
+  evaluacion_formativa: Registro experimental
+- semana: 17
+  oa:
+  - OA4
+  tema: Xilema y floema
+  actividades: Cortes de tallo de apio teñido al microscopio o lupa; modelo del transporte de savia.
+  objetivos_especificos: Elaborar modelos del transporte en el tallo.
+  bloom: Aplicar / Crear
+  evaluacion_formativa: Modelo explicado
+- semana: 18
+  oa:
+  - OA4
+  tema: Estomas y gases
+  actividades: Impresión de estomas con esmalte transparente; bolsa sobre una rama para medir transpiración.
+  objetivos_especificos: Explicar el rol de los estomas en la fotosíntesis, la respiración y la transpiración.
+  bloom: Analizar
+  evaluacion_formativa: Ficha de laboratorio
+- semana: 19
+  oa:
+  - OA4
+  tema: Plantas y animales
+  actividades: Comparación del transporte e intercambio de gases en plantas y en el cuerpo humano (vínculo
+    con la Unidad 1).
+  objetivos_especificos: Comparar sistemas de transporte de plantas y animales.
+  bloom: Analizar
+  evaluacion_formativa: Tabla comparativa
+- semana: 20
+  oa:
+  - OA4
+  tema: Investigación con plantas
+  actividades: Grupos planifican y ejecutan una investigación con una hipótesis comprobable (luz, agua
+    o sal sobre una planta o un cactus).
+  objetivos_especificos: Planificar investigaciones sobre la fisiología de las plantas.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: 'Evaluación sumativa N°4 (OA4): informe con rúbrica'
+- semana: 21
+  oa:
+  - OA1
+  - OA2
+  - OA3
+  - OA4
+  tema: Cierre de unidad
+  actividades: Comunicación de las investigaciones y mapa conceptual de la unidad.
+  objetivos_especificos: Integrar los aprendizajes de la unidad.
+  bloom: Evaluar
+  evaluacion_formativa: Coevaluación
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: la unidad progresa de la historia del modelo celular (comprender) a construir modelos de células
+    (crear), obtener evidencias del transporte (analizar) y diseñar una investigación propia con plantas
+    (evaluar y crear).
