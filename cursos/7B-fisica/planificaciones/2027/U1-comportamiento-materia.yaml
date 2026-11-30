@@ -1,0 +1,185 @@
+# Séptimo Básico · Física · 2027 — generado desde el borrador anual; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD I: Comportamiento de la materia y su clasificación'
+  profesor: Felipe Jiménez
+  curso: Séptimo Básico
+  asignatura: Física
+  mes: Marzo a julio
+proposito: Investigar experimentalmente el comportamiento de los gases, la clasificación de la materia
+  en sustancias puras y mezclas con sus métodos de separación, y los cambios físicos y químicos, relacionándolos
+  con procesos industriales de Chile y con la calidad del aire.
+objetivos:
+- oa: OA13
+  texto: 'Investigar experimentalmente y explicar el comportamiento de gases ideales en situaciones cotidianas,
+    considerando: • Factores como presión, volumen y temperatura. • Las leyes que los modelan. • La teoría
+    cinético-molecular.'
+- oa: OA14
+  texto: Investigar experimentalmente y explicar la clasificación de la materia en sustancias puras y
+    mezclas (homogéneas y heterogéneas), los procedimientos de separación de mezclas (decantación, filtración,
+    tamizado y destilación), considerando su aplicación industrial en la metalurgia, la minería y el tratamiento
+    de aguas servidas, entre otros.
+- oa: OA15
+  texto: Investigar experimentalmente los cambios de la materia y argumentar con evidencia empírica que
+    estos pueden ser físicos o químicos.
+duracion: 17 semanas (34 horas pedagógicas)
+semanas:
+- semana: 1
+  oa:
+  - OA13
+  tema: ¿De qué está hecho todo?
+  actividades: 'Diagnóstico con objetos del aula: sólido, líquido o gas. Jeringa sellada con aire, agua
+    y arena: ¿cuál se comprime?'
+  objetivos_especificos: Reconocer ideas previas sobre los estados de la materia y la compresibilidad.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Ticket de salida
+- semana: 2
+  oa:
+  - OA13
+  tema: Teoría cinético-molecular
+  actividades: 'Simulación PhET «Estados de la materia»: movimiento de partículas al calentar y enfriar.
+    Modelo dibujado de sólido, líquido y gas.'
+  objetivos_especificos: Explicar las diferencias entre gases y líquidos con la teoría cinético-molecular.
+  bloom: Comprender
+  evaluacion_formativa: Modelo dibujado
+- semana: 3
+  oa:
+  - OA13
+  tema: Presión, volumen y temperatura
+  actividades: Globo en botella con agua caliente y fría; jeringa con manómetro casero. Magnitudes y unidades
+    de P, V y T.
+  objetivos_especificos: Describir las magnitudes presión, volumen y temperatura en gases del entorno.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Registro de observaciones
+- semana: 4
+  oa:
+  - OA13
+  tema: Ley de Boyle
+  actividades: 'Jeringa y PhET «Propiedades de los gases»: tabla P–V a temperatura constante y gráfico.'
+  objetivos_especificos: Relacionar presión y volumen de un gas a temperatura constante.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Tabla y gráfico P–V
+- semana: 5
+  oa:
+  - OA13
+  tema: Leyes de Charles y Gay-Lussac
+  actividades: Globo en agua caliente y hielo; olla a presión como ejemplo. Gráficos V–T y P–T con datos
+    entregados.
+  objetivos_especificos: Analizar la relación del volumen y la presión con la temperatura.
+  bloom: Analizar
+  evaluacion_formativa: Guía de problemas cualitativos
+- semana: 6
+  oa:
+  - OA13
+  tema: Gases, cuerpo y ambiente
+  actividades: 'Respiración y buceo (presión en el cuerpo). Calidad del aire en Villa Alemana: datos SINCA
+    y episodios críticos; efecto invernadero.'
+  objetivos_especificos: Relacionar el comportamiento de los gases con el cuerpo humano, la calidad del
+    aire y el calentamiento global.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Ficha de análisis de datos
+- semana: 7
+  oa:
+  - OA13
+  tema: Evaluación OA13
+  actividades: Investigación breve en grupos (pregunta, predicción, medición con jeringa) y evaluación
+    escrita.
+  objetivos_especificos: Evaluar la comprensión del comportamiento de los gases.
+  bloom: Evaluar
+  evaluacion_formativa: Evaluación sumativa N°1 (OA13)
+- semana: 8
+  oa:
+  - OA14
+  tema: Sustancias puras y mezclas
+  actividades: Clasificación de muestras (sal, agua, aire, bebida, arena con piedras). Elemento, compuesto,
+    mezcla homogénea y heterogénea.
+  objetivos_especificos: Clasificar la materia en sustancias puras y mezclas.
+  bloom: Comprender
+  evaluacion_formativa: Tabla de clasificación
+- semana: 9
+  oa:
+  - OA14
+  tema: Separar mezclas I
+  actividades: 'Laboratorio por estaciones: tamizado, decantación y filtración de mezclas preparadas.'
+  objetivos_especificos: Investigar experimentalmente métodos de separación de mezclas.
+  bloom: Aplicar
+  evaluacion_formativa: Informe de laboratorio breve
+- semana: 10
+  oa:
+  - OA14
+  tema: 'Separar mezclas II: destilación'
+  actividades: Demostración de destilación de agua con sal; evaporación al sol. Destilación en la obtención
+    de combustibles.
+  objetivos_especificos: Describir la destilación y su uso industrial.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Diagrama de flujo
+- semana: 11
+  oa:
+  - OA14
+  tema: Mezclas en la industria chilena
+  actividades: 'Casos: planta de tratamiento de aguas servidas, flotación en la minería del cobre, potabilización.
+    Diseño de un proceso para limpiar agua turbia.'
+  objetivos_especificos: Argumentar el uso de métodos de separación en procesos industriales.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: Diseño de proceso con rúbrica
+- semana: 12
+  oa:
+  - OA14
+  tema: Evaluación OA14
+  actividades: 'Desafío práctico: separar una mezcla de cuatro componentes y justificar el orden de los
+    métodos. Prueba escrita.'
+  objetivos_especificos: Evaluar la clasificación y separación de mezclas.
+  bloom: Evaluar
+  evaluacion_formativa: Evaluación sumativa N°2 (OA14)
+- semana: 13
+  oa:
+  - OA15
+  tema: Cambios en la materia
+  actividades: 'Observación de fenómenos: hielo que se derrite, papel que se quema, clavo oxidado, leche
+    cortada. ¿Qué cambió?'
+  objetivos_especificos: Identificar cambios de la materia en fenómenos naturales y cotidianos.
+  bloom: Comprender
+  evaluacion_formativa: Ticket de salida
+- semana: 14
+  oa:
+  - OA15
+  tema: Cambio físico o químico
+  actividades: 'Experimentos: bicarbonato y vinagre, disolver azúcar, quemar una vela, calentar azúcar.
+    Evidencias de reacción química y reversibilidad.'
+  objetivos_especificos: Explicar los cambios físicos y químicos con sus características y reversibilidad.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Ficha de evidencias
+- semana: 15
+  oa:
+  - OA15
+  tema: Investigación de un cambio
+  actividades: 'Diseño y ejecución en grupos: variable que acelera la oxidación de una manzana o un clavo
+    (pregunta, hipótesis, registro).'
+  objetivos_especificos: Investigar experimentalmente un cambio de la materia.
+  bloom: Analizar / Crear
+  evaluacion_formativa: Bitácora de investigación
+- semana: 16
+  oa:
+  - OA15
+  tema: Cambios en procesos del país
+  actividades: 'Casos: fundición de cobre, combustión de leña, fabricación de pan y cemento. Argumentación
+    con evidencia: ¿físico o químico?'
+  objetivos_especificos: Argumentar sobre cambios físicos y químicos en procesos industriales y energéticos.
+  bloom: Evaluar
+  evaluacion_formativa: Argumento escrito con evidencia
+- semana: 17
+  oa:
+  - OA13
+  - OA14
+  - OA15
+  tema: Evaluación OA15 y cierre
+  actividades: Comunicación de la investigación de la semana 15 y evaluación escrita del OA15.
+  objetivos_especificos: Evaluar los aprendizajes de la unidad.
+  bloom: Evaluar
+  evaluacion_formativa: Evaluación sumativa N°3 (OA15)
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: la unidad avanza en tres ciclos (gases, mezclas y cambios), cada uno desde observar y comprender
+    un fenómeno a investigarlo experimentalmente y argumentar su uso en procesos del país.

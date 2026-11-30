@@ -1,0 +1,183 @@
+# Octavo Básico · Física · 2027 — generado desde el borrador anual; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD II: Estudio y organización de la materia'
+  profesor: Felipe Jiménez
+  curso: Octavo Básico
+  asignatura: Física
+  mes: Agosto a diciembre
+proposito: Analizar la evolución de los modelos atómicos, modelar cómo los átomos interactúan para formar
+  iones, moléculas y sustancias, usar la tabla periódica para predecir propiedades de los elementos y
+  argumentar que algunos elementos son soporte de la vida.
+objetivos:
+- oa: OA12
+  texto: 'Investigar y analizar cómo ha evolucionado el conocimiento de la constitución de la materia,
+    considerando los aportes y las evidencias de: • La teoría atómica de Dalton. • Los modelos atómicos
+    desarrollados por Thomson, Rutherford y Bohr, entre otros.'
+- oa: OA13
+  texto: Desarrollar modelos que expliquen que la materia está constituida por átomos que interactúan,
+    generando diversas partículas y sustancias.
+- oa: OA14
+  texto: 'Usar la tabla periódica como un modelo para predecir las propiedades relativas de los elementos
+    químicos basados en los patrones de sus átomos, considerando: • El número atómico. • La masa atómica.
+    • La conductividad eléctrica. • La conductividad térmica. • El brillo. • Los enlaces que se pueden
+    formar.'
+- oa: OA15
+  texto: Investigar y argumentar, en base a evidencias, que existen algunos elementos químicos más frecuentes
+    en la Tierra que son comunes en los seres vivos y son soporte para la vida, como el carbono, el hidrógeno,
+    el oxígeno y el nitrógeno.
+duracion: 17 semanas (34 horas pedagógicas)
+semanas:
+- semana: 1
+  oa:
+  - OA12
+  tema: ¿De qué está hecha la materia?
+  actividades: 'Diagnóstico: dividir un trozo de papel aluminio «hasta el final». Ideas de Demócrito y
+    la caja negra (inferir sin ver).'
+  objetivos_especificos: Reconocer ideas previas sobre la constitución de la materia.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Ticket de salida
+- semana: 2
+  oa:
+  - OA12
+  tema: Dalton y Thomson
+  actividades: Postulados de Dalton; experimento de rayos catódicos (video) y modelo del budín de pasas.
+  objetivos_especificos: Describir la teoría de Dalton y el modelo de Thomson con sus evidencias.
+  bloom: Comprender
+  evaluacion_formativa: Organizador gráfico
+- semana: 3
+  oa:
+  - OA12
+  tema: Rutherford
+  actividades: Simulación del experimento de la lámina de oro (PhET «Dispersión de Rutherford»); debilidades
+    del modelo anterior.
+  objetivos_especificos: Relacionar las evidencias experimentales con el modelo de Rutherford.
+  bloom: Analizar
+  evaluacion_formativa: Ficha de simulación
+- semana: 4
+  oa:
+  - OA12
+  tema: Bohr y las partículas subatómicas
+  actividades: Espectros con lámpara y CD; electrón, protón y neutrón. Número atómico (Z) y másico (A).
+  objetivos_especificos: Argumentar los postulados de Bohr y usar Z y A.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Guía de ejercicios
+- semana: 5
+  oa:
+  - OA12
+  tema: Evaluación OA12
+  actividades: Línea de tiempo argumentada de los modelos atómicos y evaluación escrita.
+  objetivos_especificos: Evaluar la evolución de los modelos atómicos.
+  bloom: Evaluar
+  evaluacion_formativa: Evaluación sumativa N°1 (OA12)
+- semana: 6
+  oa:
+  - OA13
+  tema: Diagramas atómicos
+  actividades: 'PhET «Construye un átomo»: núcleo y electrósfera; diagramas de distintos átomos.'
+  objetivos_especificos: Construir modelos de diagrama atómico.
+  bloom: Aplicar
+  evaluacion_formativa: Diagramas atómicos
+- semana: 7
+  oa:
+  - OA13
+  tema: Iones
+  actividades: Transferencia de electrones con fichas; formación de cationes y aniones (Na+, Cl−).
+  objetivos_especificos: Explicar la formación de iones.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Ticket de salida
+- semana: 8
+  oa:
+  - OA13
+  tema: Enlaces y moléculas
+  actividades: Modelos con plasticina y palitos (H₂O, CO₂, NaCl); regla del dueto y del octeto.
+  objetivos_especificos: Representar la formación de enlaces y moléculas.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Modelos con explicación
+- semana: 9
+  oa:
+  - OA13
+  tema: Cambios y masa molar
+  actividades: Reacción simple reorganizando átomos (modelos); masa molar de sustancias comunes.
+  objetivos_especificos: Relacionar los cambios de la materia con la reorganización de átomos y estimar
+    la masa molar.
+  bloom: Analizar
+  evaluacion_formativa: Evaluación sumativa N°2 (OA13)
+- semana: 10
+  oa:
+  - OA14
+  tema: Antes de la tabla
+  actividades: Juego de cartas con propiedades de elementos para ordenarlos (triadas de Döbereiner y octavas
+    de Newlands); Mendeléiev.
+  objetivos_especificos: Identificar intentos previos al modelo periódico actual.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Registro del juego
+- semana: 11
+  oa:
+  - OA14
+  tema: Grupos y períodos
+  actividades: 'Lectura de la tabla periódica: Z creciente, grupos, períodos, metales y no metales.'
+  objetivos_especificos: Identificar la organización de la tabla periódica.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Guía de lectura de la tabla
+- semana: 12
+  oa:
+  - OA14
+  tema: Propiedades de los elementos
+  actividades: Prueba de conductividad eléctrica y térmica y de brillo con muestras (cobre, aluminio,
+    carbón, azufre en foto); predicción de enlaces iónicos y covalentes.
+  objetivos_especificos: Predecir propiedades de los elementos con la tabla periódica.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Tabla de propiedades
+- semana: 13
+  oa:
+  - OA14
+  tema: Evaluación OA14
+  actividades: 'Desafío: ubicar un «elemento misterioso» a partir de sus propiedades y justificar. Evaluación
+    escrita.'
+  objetivos_especificos: Evaluar el uso de la tabla periódica como modelo.
+  bloom: Evaluar
+  evaluacion_formativa: Evaluación sumativa N°3 (OA14)
+- semana: 14
+  oa:
+  - OA15
+  tema: Elementos de la Tierra y la vida
+  actividades: Gráficos de abundancia de elementos en la corteza, el aire y el cuerpo humano; bioelementos
+    C, H, O y N.
+  objetivos_especificos: Identificar los elementos más frecuentes en la Tierra y en los seres vivos.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Ficha de gráficos
+- semana: 15
+  oa:
+  - OA15
+  tema: Moléculas de la vida
+  actividades: Modelos de aminoácido, glucosa y agua; vínculo con los nutrientes estudiados en Biología.
+  objetivos_especificos: Reconocer la formación de sustancias de los seres vivos a partir de bioelementos.
+  bloom: Analizar
+  evaluacion_formativa: Modelo explicado
+- semana: 16
+  oa:
+  - OA15
+  tema: Equilibrio de elementos
+  actividades: 'Casos: déficit de hierro, exceso de nitratos en el agua, ciclo del nitrógeno. Investigación
+    breve en grupos.'
+  objetivos_especificos: Argumentar con evidencias el rol de los elementos en los seres vivos y sus desequilibrios.
+  bloom: Evaluar
+  evaluacion_formativa: 'Evaluación sumativa N°4 (OA15): informe breve'
+- semana: 17
+  oa:
+  - OA12
+  - OA13
+  - OA14
+  - OA15
+  tema: Cierre de unidad
+  actividades: 'Mapa conceptual de la unidad: del átomo a la vida.'
+  objetivos_especificos: Integrar los aprendizajes de la unidad.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: Mapa conceptual con rúbrica
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: la unidad sigue la historia del átomo (comprender y analizar evidencias), pasa a modelar interacciones
+    entre átomos (aplicar) y cierra evaluando el rol de los elementos en la vida.

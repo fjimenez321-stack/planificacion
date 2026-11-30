@@ -1,0 +1,38 @@
+{
+ "pdf": "programas/7B/fuente/programa.pdf",
+ "basico": false,
+ "unidades": [
+  {
+   "n": 1,
+   "pages": [
+    84,
+    85
+   ]
+  },
+  {
+   "n": 2,
+   "pages": [
+    135,
+    136,
+    137,
+    138,
+    139
+   ]
+  },
+  {
+   "n": 3,
+   "pages": [
+    210,
+    211,
+    212
+   ]
+  },
+  {
+   "n": 4,
+   "pages": [
+    262,
+    263
+   ]
+  }
+ ]
+}

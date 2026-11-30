@@ -1,0 +1,171 @@
+# Octavo Básico · Biología · 2027 — generado desde el borrador anual; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD I: Nutrición y salud'
+  profesor: Felipe Jiménez
+  curso: Octavo Básico
+  asignatura: Biología
+  mes: Marzo a junio
+proposito: Explicar con evidencias la interacción de los sistemas digestivo, circulatorio, respiratorio
+  y excretor, investigar los nutrientes de los alimentos y evaluar los factores que mantienen un cuerpo
+  saludable, proponiendo un plan de vida saludable.
+objetivos:
+- oa: OA5
+  texto: 'Explicar, basados en evidencias, la interacción de sistemas del cuerpo humano, organizados por
+    estructuras especializadas que contribuyen a su equilibrio, considerando: • La digestión de los alimentos
+    por medio de la acción de enzimas digestivas y su absorción o paso a la sangre. • El rol del sistema
+    circulatorio en el transporte de sustancias como nutrientes, gases, desechos metabólicos y anticuerpos.
+    • El proceso de ventilación pulmonar e intercambio gaseoso a nivel alveolar. • El rol del sistema
+    excretor en relación con la filtración de la sangre, la regulación de la cantidad de agua en el cuerpo
+    y la eliminación de desechos. • La prevención de enfermedades debido al consumo excesivo de sustancias
+    como tabaco, alcohol, grasas y sodio, que se relacionan con estos sistemas.'
+- oa: OA6
+  texto: Investigar experimentalmente y explicar las características de los nutrientes (carbohidratos,
+    proteínas, grasas, vitaminas, minerales y agua) en los alimentos y sus efectos para la salud humana.
+- oa: OA7
+  texto: 'Analizar y evaluar, basados en evidencias los factores que contribuyen a mantener un cuerpo
+    saludable, proponiendo un plan que considere: • Una alimentación balanceada. • Un ejercicio físico
+    regular. • Evitar consumo de alcohol, tabaco y drogas.'
+duracion: 15 semanas (30 horas pedagógicas)
+semanas:
+- semana: 1
+  oa:
+  - OA5
+  tema: ¿Qué pasa con lo que comemos?
+  actividades: 'Diagnóstico: recorrido de una galleta por el cuerpo (dibujo). Modelo del tubo digestivo
+    con medias y bolsa.'
+  objetivos_especificos: Reconocer ideas previas sobre la nutrición.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Ticket de salida
+- semana: 2
+  oa:
+  - OA5
+  tema: Digestión y absorción
+  actividades: 'Experimento: saliva y almidón con lugol; galleta en vinagre (ácido). Absorción en las
+    vellosidades.'
+  objetivos_especificos: Investigar cambios químicos y físicos de los alimentos en la digestión.
+  bloom: Aplicar
+  evaluacion_formativa: Informe de laboratorio breve
+- semana: 3
+  oa:
+  - OA5
+  tema: Sangre y circulación
+  actividades: Modelo de sangre (agua, lentejas, porotos, arroz); medición de pulso en reposo y tras ejercicio.
+  objetivos_especificos: Explicar las funciones de la sangre y del sistema circulatorio en el transporte
+    de sustancias.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Tabla de datos de pulso
+- semana: 4
+  oa:
+  - OA5
+  tema: Respiración
+  actividades: Modelo de pulmón con botella y globos; agua de cal con aire espirado. Intercambio gaseoso
+    alveolar.
+  objetivos_especificos: Describir la ventilación pulmonar y el intercambio gaseoso.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Modelo explicado
+- semana: 5
+  oa:
+  - OA5
+  tema: Excreción
+  actividades: Modelo de filtración (embudo, filtro, mezcla); análisis de datos de volumen de orina y
+    consumo de agua.
+  objetivos_especificos: Interpretar datos sobre el rol del sistema excretor.
+  bloom: Analizar
+  evaluacion_formativa: Ficha de análisis de datos
+- semana: 6
+  oa:
+  - OA5
+  tema: Sistemas que trabajan juntos
+  actividades: Mapa conceptual de la interacción de los cuatro sistemas; caso de tabaco, alcohol, grasas
+    y sodio.
+  objetivos_especificos: Elaborar modelos del equilibrio del organismo y proponer medidas de prevención.
+  bloom: Analizar / Crear
+  evaluacion_formativa: Mapa conceptual con rúbrica
+- semana: 7
+  oa:
+  - OA5
+  tema: Evaluación OA5
+  actividades: Evaluación escrita con análisis de un caso clínico simple.
+  objetivos_especificos: Evaluar la explicación de la interacción de sistemas.
+  bloom: Evaluar
+  evaluacion_formativa: Evaluación sumativa N°1 (OA5)
+- semana: 8
+  oa:
+  - OA6
+  tema: Nutrientes en los alimentos
+  actividades: 'Laboratorio: almidón (lugol), lípidos (papel), proteínas (biuret) en alimentos comunes.'
+  objetivos_especificos: Identificar experimentalmente nutrientes en alimentos.
+  bloom: Aplicar
+  evaluacion_formativa: Registro experimental
+- semana: 9
+  oa:
+  - OA6
+  tema: Funciones de los nutrientes
+  actividades: Nutrientes y sus unidades (aminoácidos, monosacáridos, ácidos grasos); funciones energética,
+    constructora y reguladora.
+  objetivos_especificos: Asociar nutrientes con sus unidades y funciones.
+  bloom: Comprender
+  evaluacion_formativa: Tabla de nutrientes
+- semana: 10
+  oa:
+  - OA6
+  tema: Etiquetado de alimentos
+  actividades: 'Análisis de envases reales: sellos «ALTO EN» (Ley 20.606), tabla nutricional, azúcar,
+    grasas saturadas y sodio por porción.'
+  objetivos_especificos: Interpretar el etiquetado nutricional para seleccionar alimentos saludables.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: 'Evaluación sumativa N°2 (OA6): ficha de análisis'
+- semana: 11
+  oa:
+  - OA7
+  tema: Salud y metabolismo
+  actividades: Salud como bienestar físico, mental y social; metabolismo (catabolismo y anabolismo); gasto
+    energético según edad y actividad.
+  objetivos_especificos: Determinar el metabolismo y relacionarlo con la actividad física.
+  bloom: Comprender
+  evaluacion_formativa: Ticket de salida
+- semana: 12
+  oa:
+  - OA7
+  tema: Desequilibrios de la salud
+  actividades: 'Casos con datos: hipertensión, osteoporosis y obesidad. Enfoque en hábitos, sin juicios
+    sobre cuerpos.'
+  objetivos_especificos: Analizar situaciones de desequilibrio en la salud a partir de evidencias.
+  bloom: Analizar
+  evaluacion_formativa: Ficha de casos
+- semana: 13
+  oa:
+  - OA7
+  tema: Tradición y vida sana
+  actividades: Alimentos y juegos de pueblos originarios (palin, quínoa, merkén); prevención del consumo
+    de alcohol, tabaco y drogas (SENDA).
+  objetivos_especificos: Evaluar hábitos saludables y conductas de prevención.
+  bloom: Evaluar
+  evaluacion_formativa: Pauta de discusión
+- semana: 14
+  oa:
+  - OA7
+  tema: Plan de vida saludable
+  actividades: Grupos diseñan un plan semanal de alimentación balanceada y actividad física para un personaje
+    ficticio, con fundamentos.
+  objetivos_especificos: Proponer un plan saludable basado en evidencias.
+  bloom: Crear
+  evaluacion_formativa: 'Evaluación sumativa N°3 (OA7): plan con rúbrica'
+- semana: 15
+  oa:
+  - OA5
+  - OA6
+  - OA7
+  tema: Cierre de unidad
+  actividades: Presentación breve de los planes y retroalimentación entre grupos.
+  objetivos_especificos: Integrar los aprendizajes de la unidad.
+  bloom: Evaluar
+  evaluacion_formativa: Coevaluación
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: la unidad va del funcionamiento de los sistemas (comprender y modelar) a los nutrientes (investigar)
+    y termina en evaluar hábitos y crear un plan; el plan se hace para un personaje ficticio, no sobre
+    el cuerpo de los estudiantes.
