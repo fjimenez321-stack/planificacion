@@ -1,0 +1,117 @@
+# Cuarto Medio · Física (Formación Diferenciada) · 2027 — borrador; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD III: Cambio climático: del saber a la acción sostenible'
+  profesor: Felipe Jiménez
+  curso: Cuarto Medio
+  asignatura: Física
+  mes: Julio a septiembre
+proposito: Esta unidad busca que los estudiantes comprendan el cambio climático desde las ciencias físicas, analizando
+  datos actuales e históricos, aplicando conocimientos de termodinámica y mecánica de fluidos a sistemas naturales
+  como la atmósfera y los océanos, e integrando otros saberes para evaluar y diseñar acciones sostenibles en su
+  territorio.
+objetivos:
+- oa: OA1
+  texto: Analizar, con base en datos científicos actuales e históricos, el fenómeno del cambio climático global,
+    considerando los patrones observados, sus causas probables, efectos actuales y posibles consecuencias futuras
+    sobre la Tierra, los sistemas naturales y la sociedad.
+- oa: OA5
+  texto: Investigar y aplicar conocimientos de la física (como mecánica de fluidos, electromagnetismo y termodinámica)
+    para la comprensión de fenómenos y procesos que ocurren en sistemas naturales, tales como; los océanos, el interior
+    de la Tierra, la atmósfera, las aguas dulces y los suelos.
+- oa: OA6
+  texto: Valorar la importancia de la integración de los conocimientos de la física con otras ciencias para el análisis
+    y la propuesta de soluciones a problemas actuales, considerando las implicancias éticas, sociales y ambientales.
+duracion: 8 semanas
+semanas:
+- semana: 1
+  oa:
+  - OA1
+  tema: Tiempo, clima y sistema climático
+  actividades: 'Actividad 1 del programa: diferenciar estaciones del año, tiempo atmosférico, clima, variabilidad
+    y cambio climático con datos de la Dirección Meteorológica de Chile para Valparaíso. Esquema del sistema climático
+    (atmósfera, hidrósfera, criósfera, litósfera, biósfera).'
+  objetivos_especificos: Diferenciar los conceptos de tiempo, clima, variabilidad y cambio climático.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Ticket de salida con casos para clasificar (OA1-i1)
+- semana: 2
+  oa:
+  - OA1
+  tema: Balance energético y efecto invernadero
+  actividades: 'Actividad 1 del programa: radiación solar, albedo y emisión infrarroja. Experimento con dos frascos
+    o botellas (uno con CO₂ de bicarbonato y vinagre) bajo una lámpara, registrando temperatura. Diseño de un juego
+    didáctico sobre el sistema climático.'
+  objetivos_especificos: Aplicar conocimientos de las ciencias físicas para explicar las interacciones en el sistema
+    climático.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Gráfico temperatura-tiempo con conclusión (OA1-i2)
+- semana: 3
+  oa:
+  - OA1
+  tema: ¿Somos responsables del cambio climático?
+  actividades: 'Actividad 2 del programa: análisis de gráficos del IPCC (anomalía de temperatura, CO₂, nivel del
+    mar) y de la curva de Keeling. Seleccionar datos pertinentes y distinguir variabilidad natural de tendencia.'
+  objetivos_especificos: Analizar datos científicos actuales e históricos sobre el cambio climático.
+  bloom: Analizar
+  evaluacion_formativa: Guía de análisis de gráficos (OA1-i4)
+- semana: 4
+  oa:
+  - OA1
+  tema: Debate sobre el origen antropogénico
+  actividades: 'Actividad 2 del programa: debate con roles a partir de las evidencias; una comisión de estudiantes
+    evalúa la calidad de los argumentos. Cierre docente sobre causas naturales y antropogénicas y consecuencias futuras.'
+  objetivos_especificos: Argumentar sobre las causas del cambio climático actual con base en evidencias.
+  bloom: Evaluar
+  evaluacion_formativa: 'Evaluación N°1 (OA1): debate evaluado con rúbrica (OA1-i3, OA1-i4)'
+- semana: 5
+  oa:
+  - OA5
+  tema: Física de la atmósfera y del océano
+  actividades: 'Actividad 3 del programa: convección, presión y densidad en fluidos. Experimentos simples (agua fría
+    y caliente con colorante, agua dulce y salada) para modelar corrientes. Corriente de Humboldt, El Niño y la
+    megasequía.'
+  objetivos_especificos: Aplicar conocimientos de mecánica de fluidos y termodinámica para describir fenómenos de
+    la atmósfera y el océano.
+  bloom: Aplicar
+  evaluacion_formativa: Registro de experimento con explicación física (OA5-i1)
+- semana: 6
+  oa:
+  - OA5
+  tema: Investigación de un fenómeno local
+  actividades: 'Actividad 3 del programa: los equipos investigan un fenómeno de la región (marejadas, sequía del
+    Aconcagua, incendios forestales, islas de calor, aluviones) y lo conectan con lo global usando el Explorador
+    Climático del CR2. Reporte científico.'
+  objetivos_especificos: Planificar y desarrollar una investigación sobre un fenómeno natural del territorio y su
+    relación con el sistema climático.
+  bloom: Analizar
+  evaluacion_formativa: 'Evaluación N°2 (OA5): reporte científico con rúbrica (OA5-i1, OA5-i2)'
+- semana: 7
+  oa:
+  - OA6
+  tema: Acción por el cambio climático
+  actividades: 'Actividad 4 del programa: alcances del cambio climático y de las acciones de mitigación y adaptación.
+    Diseño en equipos de un proyecto de acción sostenible para el colegio o la comuna que integre física, biología,
+    geografía y economía.'
+  objetivos_especificos: Diseñar una acción sostenible que integre conocimientos de diversas ciencias.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: Ficha de proyecto con coevaluación (OA6-i5, OA6-i6)
+- semana: 8
+  oa:
+  - OA1
+  - OA5
+  - OA6
+  tema: 'Evaluación: ¿estoy en condiciones de liderar discusiones sobre cambio climático?'
+  actividades: 'Actividad de Evaluación del programa: a partir de una noticia regional, analizan el fenómeno, explican
+    sus bases físicas y presentan su proyecto de acción justificando la integración de disciplinas.'
+  objetivos_especificos: Evaluar un problema climático del territorio y comunicar una propuesta fundamentada en las
+    ciencias físicas.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: 'Evaluación N°3 (OA1, OA5, OA6): presentación del proyecto con rúbrica (OA1-i1, OA1-i2, OA1-i3,
+    OA5-i1, OA6-i4)'
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: El programa estima 10 semanas para esta unidad; aquí se comprime a 8 por el término anticipado del año en
+    cuarto medio. Se acortan las actividades 3 y 4 (17 h cada una en el programa). La progresión va de diferenciar
+    conceptos a analizar datos, investigar un fenómeno local y diseñar una acción.

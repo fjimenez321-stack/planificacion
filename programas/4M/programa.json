@@ -1,0 +1,615 @@
+{
+ "nivel": "4° Medio",
+ "asignatura": "Física (Formación Diferenciada)",
+ "fuente": "Programa de Estudio Física 3° o 4° medio, Formación Diferenciada (Mineduc, Unidad de Currículum y Evaluación, 2020; aprobado por el CNED, acuerdo N°104/2019)",
+ "habilidades": [
+  {
+   "oa": "OAa",
+   "texto": "Formular preguntas y problemas sobre tópicos científicos de interés, a partir de la observación de fenómenos y/o la exploración de diversas fuentes."
+  },
+  {
+   "oa": "OAb",
+   "texto": "Planificar y desarrollar investigaciones que permitan recoger evidencias y contrastar hipótesis, con apoyo de herramientas tecnológicas y matemáticas."
+  },
+  {
+   "oa": "OAc",
+   "texto": "Describir patrones, tendencias y relaciones entre datos, información y variables."
+  },
+  {
+   "oa": "OAd",
+   "texto": "Analizar las relaciones entre las partes de un sistema en fenómenos y problemas de interés, a partir de tablas, gráficos, diagramas y modelos."
+  },
+  {
+   "oa": "OAe",
+   "texto": "Construir, usar y comunicar argumentos científicos."
+  },
+  {
+   "oa": "OAf",
+   "texto": "Desarrollar y usar modelos basados en evidencia, para predecir y explicar mecanismos y fenómenos naturales."
+  },
+  {
+   "oa": "OAg",
+   "texto": "Diseñar proyectos para encontrar soluciones a problemas, usando la imaginación y la creatividad."
+  },
+  {
+   "oa": "OAh",
+   "texto": "Evaluar la validez de información proveniente de diversas fuentes, distinguiendo entre evidencia científica e interpretación, y analizar sus alcances y limitaciones."
+  },
+  {
+   "oa": "OAi",
+   "texto": "Analizar críticamente implicancias sociales, económicas, éticas y ambientales de problemas relacionados con controversias públicas que involucran ciencia y tecnología."
+  }
+ ],
+ "unidades": [
+  {
+   "eje": "Física",
+   "unidad": 1,
+   "nombre": "Cosmos: ¿en qué momento y lugar del universo nos encontramos?",
+   "oa": [
+    {
+     "oa": "OA2",
+     "texto": "Comprender, basándose en el estudio historiográfico, las explicaciones científicas sobre el origen y la evolución del universo.",
+     "indicadores": [
+      {
+       "id": "OA2-i1",
+       "texto": "Evalúan evidencias y alcances que sus\u0002tentan explicaciones científicas sobre el origen y la evolución del universo.",
+       "origen": [
+        "Evaluación",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA2-i2",
+       "texto": "Desarrollan y usan modelos para ex\u0002plicar el dinamismo de los saberes del universo a lo largo de la historia.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 2",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA2-i3",
+       "texto": "Construyen argumentos sobre la influencia de la realidad geográfica, social y cultural en la construcción de cosmogonías.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 2",
+        "Actividad 3",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA2-i4",
+       "texto": "Describen las relaciones entre las explicaciones científicas sobre el origen y la evolu\u0002ción del universo y las evidencias que las sustentan.",
+       "origen": [
+        "Actividad 3"
+       ]
+      }
+     ]
+    }
+   ],
+   "habilidades": [
+    "OAa",
+    "OAb",
+    "OAc",
+    "OAe",
+    "OAf",
+    "OAh"
+   ],
+   "actividades": [
+    {
+     "n": 1,
+     "tipo": "actividad",
+     "titulo": "¿Cuál es el rol de los saberes ancestrales en la comprensión actual del cosmos?",
+     "oa": [
+      "OA2",
+      "OAa",
+      "OAb",
+      "OAf"
+     ],
+     "horas": 9
+    },
+    {
+     "n": 2,
+     "tipo": "actividad",
+     "titulo": "¿Qué historia me han contado sobre la confrontación de los modelos geocéntrico y heliocéntrico del cosmos?",
+     "oa": [
+      "OA2",
+      "OAb",
+      "OAf",
+      "OAh"
+     ],
+     "horas": 14
+    },
+    {
+     "n": 3,
+     "tipo": "actividad",
+     "titulo": "Teoría del Big Bang: ¿de dónde viene y hasta dónde llega?",
+     "oa": [
+      "OA2",
+      "OAa",
+      "OAb",
+      "OAc",
+      "OAe",
+      "OAf",
+      "OAh"
+     ],
+     "horas": 14
+    },
+    {
+     "n": 4,
+     "tipo": "actividad",
+     "titulo": "Temas de frontera sobre el cosmos: ¡¿Estoy listo para ampliar mis horizontes?!",
+     "oa": [
+      "OA2",
+      "OAa",
+      "OAb",
+      "OAf",
+      "OAh",
+      "OAi"
+     ],
+     "horas": 12
+    },
+    {
+     "n": null,
+     "tipo": "evaluacion",
+     "titulo": "Cosmos: saberes e interrogantes",
+     "oa": [
+      "OA2",
+      "OAe",
+      "OAf",
+      "OAh"
+     ],
+     "horas": 5
+    }
+   ]
+  },
+  {
+   "eje": "Física",
+   "unidad": 2,
+   "nombre": "Fuerzas centrales: ¿de qué tratan y cómo se manifiestan en mi vida?",
+   "oa": [
+    {
+     "oa": "OA3",
+     "texto": "Analizar el movimiento de cuerpos bajo la acción de una fuerza central en diversas situaciones cotidianas o fenómenos naturales, con base en conceptos y modelos de la mecánica clásica.",
+     "indicadores": [
+      {
+       "id": "OA3-i1",
+       "texto": "Modelizan fenómenos que evidencian la re\u0002lación entre fuerzas centrales y movimiento.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA3-i2",
+       "texto": "Aplican modelos fisicomatemáticos para resolver problemas sobre movimientos de cuerpos debidos a la acción de una fuerza central.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA3-i3",
+       "texto": "Analizan la interac\u0002ción de cuerpos a distancia, mediante el uso de conceptos y modelos de la mecánica clásica.",
+       "origen": [
+        "Actividad 2"
+       ]
+      }
+     ]
+    },
+    {
+     "oa": "OA6",
+     "texto": "Valorar la importancia de la integración de los conocimientos de la física con otras ciencias para el análisis y la propuesta de soluciones a problemas actuales, considerando las implicancias éticas, sociales y ambientales.",
+     "indicadores": [
+      {
+       "id": "OA6-i1",
+       "texto": "Analizan implicancias sociales, económicas, éticas y ambientales asociadas al desarrollo tecnológico.",
+       "origen": [
+        "Evaluación",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA6-i2",
+       "texto": "Justifican la selec\u0002ción e integración de conocimientos de la mecánica clásica y de otras ciencias para el análisis de problemas.",
+       "origen": [
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA6-i3",
+       "texto": "Analizan implicancias de proyectos e inicia\u0002tivas científico-tecno\u0002lógicas que requieren conocer la acción de fuerzas centrales para su funcionamiento.",
+       "origen": [
+        "Actividad 4"
+       ]
+      }
+     ]
+    }
+   ],
+   "habilidades": [
+    "OAb",
+    "OAd",
+    "OAe",
+    "OAf",
+    "OAg",
+    "OAi"
+   ],
+   "actividades": [
+    {
+     "n": 1,
+     "tipo": "actividad",
+     "titulo": "¿Cómo explico un movimiento curvo desde la física?",
+     "oa": [
+      "OA3",
+      "OAa",
+      "OAb",
+      "OAe",
+      "OAf"
+     ],
+     "horas": 14
+    },
+    {
+     "n": 2,
+     "tipo": "actividad",
+     "titulo": "Newton y la fuerza de gravedad: ¡más que la caída de una manzana!",
+     "oa": [
+      "OA3",
+      "OAa",
+      "OAb",
+      "OAd"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 3,
+     "tipo": "actividad",
+     "titulo": "¿Vamos a modelizar los efectos de las fuerzas centrales?",
+     "oa": [
+      "OA3",
+      "OAa",
+      "OAf",
+      "OAi"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 4,
+     "tipo": "actividad",
+     "titulo": "¿Cómo y para qué poner un satélite artificial en órbita terrestre?",
+     "oa": [
+      "OA6",
+      "OA3",
+      "OAb",
+      "OAe",
+      "OAg",
+      "OAi"
+     ],
+     "horas": 12
+    },
+    {
+     "n": null,
+     "tipo": "evaluacion",
+     "titulo": "Fuerzas centrales en diversos contextos",
+     "oa": [
+      "OA3",
+      "OA6",
+      "OAf"
+     ],
+     "horas": 4
+    }
+   ]
+  },
+  {
+   "eje": "Física",
+   "unidad": 3,
+   "nombre": "Cambio climático: del saber a la acción sostenible",
+   "oa": [
+    {
+     "oa": "OA1",
+     "texto": "Analizar, con base en datos científicos actuales e históricos, el fenómeno del cambio climático global, considerando los patrones observados, sus causas probables, efectos actuales y posibles consecuencias futuras sobre la Tierra, los sistemas naturales y la sociedad.",
+     "indicadores": [
+      {
+       "id": "OA1-i1",
+       "texto": "Diferencian los conceptos de estacio\u0002nes del año, tiempo atmosférico, clima, variabilidad y cambio climático.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA1-i2",
+       "texto": "Aplican conocimientos de las ciencias físicas para explicar las interacciones en el sistema climático.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1"
+       ]
+      },
+      {
+       "id": "OA1-i3",
+       "texto": "Usan modelos para explicar los efec\u0002tos actuales y posibles consecuencias del cambio climático global sobre los sistemas naturales, los territorios y la sociedad.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA1-i4",
+       "texto": "Seleccionan datos científicos actuales e históricos pertinentes para el estudio y análisis crítico sobre el cambio climático.",
+       "origen": [
+        "Actividad 2"
+       ]
+      }
+     ]
+    },
+    {
+     "oa": "OA5",
+     "texto": "Investigar y aplicar conocimientos de la física (como mecánica de fluidos, electromagnetismo y termodinámica) para la comprensión de fenómenos y procesos que ocurren en sistemas naturales, tales como; los océanos, el interior de la Tierra, la atmósfera, las aguas dulces y los suelos.",
+     "indicadores": [
+      {
+       "id": "OA5-i1",
+       "texto": "Aplican conocimientos de las ciencias físicas para describir fenómenos que ocurren en sistemas naturales.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2",
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA5-i2",
+       "texto": "Planifican y desarrollan investigaciones sobre conocimientos de las ciencias físicas necesarios para comprender procesos y/o fenómenos que ocurren en sistemas naturales.",
+       "origen": [
+        "Actividad 3"
+       ]
+      }
+     ]
+    },
+    {
+     "oa": "OA6",
+     "texto": "Valorar la importancia de la integración de los conocimientos de la física con otras ciencias para el análisis y la propuesta de soluciones a problemas actuales, considerando las implicancias éticas, sociales y ambientales.",
+     "indicadores": [
+      {
+       "id": "OA6-i4",
+       "texto": "Justifican la selección e integración de conocimientos de diversas ciencias para analizar temas o problemas sobre cam\u0002bio climático y sistemas naturales.",
+       "origen": [
+        "Evaluación",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA6-i5",
+       "texto": "Argumentan el rol de la interdisciplinariedad para el análisis y propuesta de soluciones a problemas sobre el cambio climático.",
+       "origen": [
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA6-i6",
+       "texto": "Evalúan el alcance de acciones sostenibles.",
+       "origen": [
+        "Actividad 4"
+       ]
+      }
+     ]
+    }
+   ],
+   "habilidades": [
+    "OAa",
+    "OAb",
+    "OAc",
+    "OAd",
+    "OAe",
+    "OAf",
+    "OAg",
+    "OAh",
+    "OAi"
+   ],
+   "actividades": [
+    {
+     "n": 1,
+     "tipo": "actividad",
+     "titulo": "¿Cómo las ciencias físicas nos ayudan a comprender el cambio climático?",
+     "oa": [
+      "OA1",
+      "OAd",
+      "OAh"
+     ],
+     "horas": 8
+    },
+    {
+     "n": 2,
+     "tipo": "actividad",
+     "titulo": "Profe, ¿somos responsables del cambio climático?",
+     "oa": [
+      "OA1",
+      "OAb",
+      "OAd",
+      "OAe",
+      "OAf",
+      "OAg"
+     ],
+     "horas": 14
+    },
+    {
+     "n": 3,
+     "tipo": "actividad",
+     "titulo": "¿Cómo se relacionan los fenómenos naturales y socio-ambientales locales con los globales?",
+     "oa": [
+      "OA5",
+      "OA6",
+      "OAa",
+      "OAb",
+      "OAd",
+      "OAe"
+     ],
+     "horas": 17
+    },
+    {
+     "n": 4,
+     "tipo": "actividad",
+     "titulo": "Acción por el cambio climático: ¿cuál es mi parte en todo esto?",
+     "oa": [
+      "OA1",
+      "OA6",
+      "OAd",
+      "OAe",
+      "OAg",
+      "OAi"
+     ],
+     "horas": 17
+    },
+    {
+     "n": null,
+     "tipo": "evaluacion",
+     "titulo": "¿Estoy en condiciones de liderar discusiones sobre cambio climático?",
+     "oa": [
+      "OA1",
+      "OA5",
+      "OA6",
+      "OAe",
+      "OAf"
+     ],
+     "horas": 4
+    }
+   ]
+  },
+  {
+   "eje": "Física",
+   "unidad": 4,
+   "nombre": "Física moderna: ¿qué sabemos de lo más pequeño y lo más grande de la naturaleza?",
+   "oa": [
+    {
+     "oa": "OA4",
+     "texto": "Evaluar la contribución de la física moderna y sus teorías estructuradoras (como relatividad y mecánica cuántica) al debate sobre la naturaleza de la realidad, así como su impacto sobre la sociedad, la tecnología y los sistemas naturales.",
+     "indicadores": [
+      {
+       "id": "OA4-i1",
+       "texto": "Aplican conceptos y modelos de la teoría de la relatividad especial y general para analizar fenómenos.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA4-i2",
+       "texto": "Explican fenómenos a pequeña escala con base en principios y modelos de la mecánica cuán\u0002tica.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA4-i3",
+       "texto": "Analizan críticamente las impli\u0002cancias del conocimiento de la física moderna en la sociedad, la tecnología y los sistemas naturales.",
+       "origen": [
+        "Evaluación",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA4-i4",
+       "texto": "Argumentan la contribución de la física moderna para el debate sobre la naturaleza de la realidad.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 2",
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA4-i5",
+       "texto": "Evalúan la validez de informa\u0002ción sobre física moderna pro\u0002veniente de diversas fuentes.",
+       "origen": [
+        "Evaluación",
+        "Actividad 4"
+       ]
+      }
+     ]
+    },
+    {
+     "oa": "OA6",
+     "texto": "Valorar la importancia de la integración de los conocimientos de la física con otras ciencias para el análisis y la propuesta de soluciones a problemas actuales, considerando las implicancias éticas, sociales y ambientales.",
+     "indicadores": []
+    }
+   ],
+   "habilidades": [
+    "OAa",
+    "OAb",
+    "OAe",
+    "OAf",
+    "OAh",
+    "OAi"
+   ],
+   "actividades": [
+    {
+     "n": 1,
+     "tipo": "actividad",
+     "titulo": "¿Qué es relativo y qué absoluto? Einstein y sus nuevas ideas",
+     "oa": [
+      "OA4",
+      "OAa",
+      "OAb",
+      "OAe",
+      "OAf"
+     ],
+     "horas": 11
+    },
+    {
+     "n": 2,
+     "tipo": "actividad",
+     "titulo": "¿Qué significa que el espacio\u0002tiempo sea curvo? Einstein y la relatividad general",
+     "oa": [
+      "OA4",
+      "OAb",
+      "OAc",
+      "OAf"
+     ],
+     "horas": 16
+    },
+    {
+     "n": 3,
+     "tipo": "actividad",
+     "titulo": "La realidad en el mundo de lo muy pequeño. ¿Determinismo absoluto o determinismo probabilístico?",
+     "oa": [
+      "OA4",
+      "OAb",
+      "OAf"
+     ],
+     "horas": 14
+    },
+    {
+     "n": 4,
+     "tipo": "actividad",
+     "titulo": "¿Qué nos aporta finalmente la física moderna?",
+     "oa": [
+      "OA4",
+      "OA6",
+      "OAb",
+      "OAe",
+      "OAf",
+      "OAh"
+     ],
+     "horas": 12
+    },
+    {
+     "n": null,
+     "tipo": "evaluacion",
+     "titulo": "¿Puedo explicar diversos aspectos sobre la naturaleza de la realidad a partir de los saberes de la física moderna?",
+     "oa": [
+      "OA4",
+      "OA6",
+      "OAe",
+      "OAf",
+      "OAh"
+     ],
+     "horas": 7
+    }
+   ]
+  }
+ ]
+}

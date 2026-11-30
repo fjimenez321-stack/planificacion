@@ -1,0 +1,108 @@
+# Cuarto Medio · Física (Formación Diferenciada) · 2027 — borrador; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD IV: Física moderna: ¿qué sabemos de lo más pequeño y lo más grande de la naturaleza?'
+  profesor: Felipe Jiménez
+  curso: Cuarto Medio
+  asignatura: Física
+  mes: Octubre y noviembre
+proposito: Esta unidad busca que los estudiantes evalúen cómo la relatividad y la mecánica cuántica cambiaron las
+  ideas sobre el espacio, el tiempo y la naturaleza de la realidad, y reconozcan su presencia en la tecnología y
+  la vida cotidiana.
+objetivos:
+- oa: OA4
+  texto: Evaluar la contribución de la física moderna y sus teorías estructuradoras (como relatividad y mecánica cuántica)
+    al debate sobre la naturaleza de la realidad, así como su impacto sobre la sociedad, la tecnología y los sistemas
+    naturales.
+- oa: OA6
+  texto: Valorar la importancia de la integración de los conocimientos de la física con otras ciencias para el análisis
+    y la propuesta de soluciones a problemas actuales, considerando las implicancias éticas, sociales y ambientales.
+duracion: 8 semanas
+semanas:
+- semana: 1
+  oa:
+  - OA4
+  tema: ¿Qué es relativo y qué es absoluto?
+  actividades: 'Actividad 1 del programa: relatividad de Galileo con ejemplos de trenes y micros. El problema de
+    la luz: el experimento de Michelson-Morley y los postulados de Einstein. Contexto histórico de 1905 y obstáculos
+    para aceptar la teoría.'
+  objetivos_especificos: Explicar los postulados de la relatividad especial y por qué rompieron con la física clásica.
+  bloom: Comprender
+  evaluacion_formativa: Ticket de salida con situaciones de marcos de referencia
+- semana: 2
+  oa:
+  - OA4
+  tema: Dilatación del tiempo y contracción de la longitud
+  actividades: 'Actividad 1 del programa: experimentos mentales del reloj de luz y del vagón y el andén. Cálculo
+    del factor de Lorentz; muones atmosféricos como evidencia. Paradoja de los gemelos.'
+  objetivos_especificos: Aplicar conceptos de la relatividad especial para analizar fenómenos.
+  bloom: Aplicar
+  evaluacion_formativa: Guía de problemas (OA4-i1)
+- semana: 3
+  oa:
+  - OA4
+  tema: Espaciotiempo curvo y relatividad general
+  actividades: 'Actividad 2 del programa: principio de equivalencia (ascensor de Einstein), geometrías del espacio
+    con superficies (plana, esfera, silla de montar) y suma de ángulos de triángulos. Malla elástica para curvatura.'
+  objetivos_especificos: Describir la gravedad como curvatura del espaciotiempo.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Registro de la actividad de geometrías con preguntas
+- semana: 4
+  oa:
+  - OA4
+  tema: Evidencias de la relatividad general
+  actividades: 'Actividad 2 del programa: eclipse de 1919, lentes gravitacionales, corrección del GPS, ondas gravitacionales
+    y agujeros negros. Debate: ¿qué cambia en nuestra idea de la realidad?'
+  objetivos_especificos: Argumentar la contribución de la relatividad al debate sobre la naturaleza de la realidad.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: 'Evaluación N°1 (OA4): prueba de relatividad con problemas y argumentación (OA4-i1, OA4-i4)'
+- semana: 5
+  oa:
+  - OA4
+  tema: El mundo de lo muy pequeño
+  actividades: 'Actividad 3 del programa: cuantización (Planck, efecto fotoeléctrico), dualidad onda-partícula.
+    Experimentación: difracción con láser y cabello o CD; espectros con un espectroscopio de cartón y lámparas.'
+  objetivos_especificos: Explicar fenómenos a pequeña escala con base en principios de la mecánica cuántica.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Informe de experimentación (OA4-i2)
+- semana: 6
+  oa:
+  - OA4
+  tema: ¿Determinismo absoluto o probabilístico?
+  actividades: 'Actividad 3 del programa: experimento de la doble rendija, principio de incertidumbre y el gato de
+    Schrödinger. Debate Einstein-Bohr («Dios no juega a los dados») y lectura breve sobre interpretaciones.'
+  objetivos_especificos: Analizar cómo la mecánica cuántica cambió los modelos sobre la naturaleza de la realidad.
+  bloom: Analizar
+  evaluacion_formativa: Ensayo breve con retroalimentación (OA4-i4)
+- semana: 7
+  oa:
+  - OA4
+  - OA6
+  tema: ¿Qué nos aporta la física moderna?
+  actividades: 'Actividad 4 del programa: conversatorio sobre aplicaciones (láser, semiconductores, resonancia magnética,
+    energía nuclear, computación cuántica) y su relación con la medicina, la química y la ética. Análisis de fuentes
+    con promesas «cuánticas» pseudocientíficas.'
+  objetivos_especificos: Evaluar las implicancias de la física moderna en la sociedad, la tecnología y los sistemas
+    naturales.
+  bloom: Evaluar
+  evaluacion_formativa: Tabla de validez de fuentes (OA4-i3, OA4-i5)
+- semana: 8
+  oa:
+  - OA4
+  - OA6
+  tema: 'Evaluación: la naturaleza de la realidad según la física moderna'
+  actividades: 'Actividad de Evaluación del programa: análisis del problema del vagón y el andén, construcción de
+    argumentos y producto final (afiche, podcast o ensayo) sobre qué nos aporta la física moderna, integrando otra
+    disciplina.'
+  objetivos_especificos: Argumentar sobre la naturaleza de la realidad a partir de los saberes de la física moderna
+    y su relación con otras ciencias.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: 'Evaluación N°2 (OA4, OA6): producto final con rúbrica (OA4-i1, OA4-i2, OA4-i3, OA4-i4)'
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: El programa estima 10 semanas; se comprime a 8 porque cuarto medio termina antes. Cada bloque (relatividad
+    especial, general y cuántica) va de comprender a aplicar o analizar, y la unidad cierra evaluando y creando. El
+    OA6 no tiene indicadores propios en esta unidad del programa; se evalúa con la integración de otra disciplina
+    en el producto final.

@@ -1,0 +1,6 @@
+{
+ "fuente": "programas/4M/fuente/programa.txt",
+ "metodo": "texto",
+ "script": "scripts/programas/extraer_actividades_fisica.py",
+ "nota": "Se usó el texto extraído del PDF del programa (archivo del proyecto «4 medio física» en Claude). Este programa no trae tablas OA | indicadores; los indicadores se toman de cada actividad y de la Actividad de Evaluación de la unidad. El formato del texto difiere del de Biología de los Ecosistemas, por eso tiene su propio script. Los textos de los OA se tomaron del listado oficial «Objetivos de Aprendizaje de Física» (pp. 40-41)."
+}

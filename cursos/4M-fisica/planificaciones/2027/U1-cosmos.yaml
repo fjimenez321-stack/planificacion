@@ -1,0 +1,107 @@
+# Cuarto Medio · Física (Formación Diferenciada) · 2027 — borrador; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD I: Cosmos: ¿en qué momento y lugar del universo nos encontramos?'
+  profesor: Felipe Jiménez
+  curso: Cuarto Medio
+  asignatura: Física
+  mes: Marzo y abril
+proposito: Esta unidad busca que los estudiantes desarrollen criterios para la investigación, reflexión y el debate
+  sobre la construcción del conocimiento acerca del origen y evolución del universo en diversas culturas y momentos
+  de la historia, desde las cosmogonías de los pueblos originarios hasta la teoría del Big Bang y las preguntas
+  abiertas de la cosmología actual.
+objetivos:
+- oa: OA2
+  texto: Comprender, basándose en el estudio historiográfico, las explicaciones científicas sobre el origen y la
+    evolución del universo.
+duracion: 8 semanas
+semanas:
+- semana: 1
+  oa:
+  - OA2
+  tema: Diagnóstico y observación del cielo nocturno
+  actividades: 'Actividad 1 del programa: diagnóstico escrito sobre universo, escalas y modelos. Observación del
+    cielo nocturno como tarea (registro de lo que ven, a qué hora y en qué dirección) y conversatorio con las preguntas
+    del programa: ¿vemos el mismo cielo en todas las latitudes?, ¿lo vieron igual nuestros bisabuelos?'
+  objetivos_especificos: Formular preguntas sobre el cosmos a partir de la observación directa del cielo.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Diagnóstico (sin nota) y bitácora de observación
+- semana: 2
+  oa:
+  - OA2
+  tema: Cosmogonías y saberes ancestrales
+  actividades: 'Actividad 1 del programa: investigación por equipos de cosmogonías (mapuche, atacameña, rapanui,
+    selk''nam, maya del Popol Vuh, griega). Lectura de Wenu Mapu y del proyecto de etnoastronomía de ALMA. Cada equipo
+    comunica a la clase qué observaban, qué explicaban y para qué usaban ese saber.'
+  objetivos_especificos: Explicar la influencia del contexto geográfico, social y cultural en la construcción de
+    cosmogonías.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Ficha de investigación y exposición breve con lista de cotejo (OA2-i3)
+- semana: 3
+  oa:
+  - OA2
+  tema: El modelo geocéntrico
+  actividades: 'Actividad 2 del programa: investigación sobre Aristóteles y Ptolomeo (esferas, epiciclos). Modelo
+    físico en papel de un epiciclo para reproducir el movimiento retrógrado de Marte. ¿Qué evidencias lo sostenían?'
+  objetivos_especificos: Describir el modelo geocéntrico y las observaciones que buscaba explicar.
+  bloom: Comprender
+  evaluacion_formativa: Modelo de epiciclo con preguntas de análisis
+- semana: 4
+  oa:
+  - OA2
+  tema: La transición al modelo heliocéntrico
+  actividades: 'Actividad 2 del programa: Copérnico, Tycho, Kepler y Galileo; línea de tiempo mural con contexto
+    social y religioso. Debate «¿qué historia me han contado?»: mitos sobre la confrontación de los modelos. Representación
+    artística de un hecho de esa transición.'
+  objetivos_especificos: Analizar cómo la evidencia y el contexto sociocultural intervienen en el cambio de un modelo
+    cosmológico.
+  bloom: Analizar
+  evaluacion_formativa: 'Evaluación N°1 (OA2): representación artística con argumento escrito, rúbrica (OA2-i2, OA2-i3)'
+- semana: 5
+  oa:
+  - OA2
+  tema: Del universo estático al universo en expansión
+  actividades: 'Actividad 3 del programa: seminario sobre la evolución de las ideas sobre el cosmos (Newton, Einstein
+    y la constante cosmológica, Lemaître, Hubble). Experimento del globo con puntos para modelar la expansión y relación
+    distancia-velocidad.'
+  objetivos_especificos: Relacionar los modelos estático y dinámico del universo con las evidencias de su época.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Tabla de datos del globo y gráfico distancia-velocidad
+- semana: 6
+  oa:
+  - OA2
+  tema: Evidencias del Big Bang
+  actividades: 'Actividad 3 del programa: análisis de evidencias adaptadas (ley de Hubble, radiación cósmica de fondo,
+    abundancia de elementos livianos). Reflexión colectiva sobre ideas erróneas del Big Bang (no fue una explosión
+    en un punto). Inicio del ensayo.'
+  objetivos_especificos: Describir las relaciones entre la teoría del Big Bang y las evidencias que la sustentan.
+  bloom: Analizar
+  evaluacion_formativa: Organizador gráfico teoría-evidencia (OA2-i4) y borrador de ensayo con retroalimentación
+- semana: 7
+  oa:
+  - OA2
+  tema: Temas de frontera en cosmología
+  actividades: 'Actividad 4 del programa: estaciones de lectura sobre materia oscura, energía oscura, inflación,
+    multiverso y el universo como holograma (investigador chileno). Cada equipo distingue evidencia de interpretación
+    y presenta una pregunta que sigue abierta. Papel de los observatorios del norte de Chile.'
+  objetivos_especificos: Evaluar los alcances y límites de validez de las teorías cosmológicas actuales.
+  bloom: Evaluar
+  evaluacion_formativa: Tabla evidencia / interpretación por fuente y entrega del ensayo
+- semana: 8
+  oa:
+  - OA2
+  tema: 'Evaluación: Cosmos, saberes e interrogantes'
+  actividades: 'Actividad de Evaluación del programa: a partir de imágenes de distintas cosmogonías y modelos, construyen
+    una línea argumentativa sobre cómo cambió la comprensión del cosmos y qué sigue sin respuesta. Cierre metacognitivo
+    comparando con el diagnóstico.'
+  objetivos_especificos: Argumentar cómo se han construido y validado las explicaciones sobre el origen y la evolución
+    del universo.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: 'Evaluación N°2 (OA2): prueba de desarrollo argumentativo con rúbrica (OA2-i1, OA2-i2, OA2-i3)'
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: La unidad parte de la observación y la recolección de saberes (comprender), pasa por el análisis de la transición
+    de modelos y de las evidencias del Big Bang (analizar) y termina evaluando los límites de la cosmología actual
+    y argumentando por escrito. En 2024 esta unidad fue la segunda; en 2027 queda primera, como en el programa.

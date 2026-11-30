@@ -1,0 +1,115 @@
+# Cuarto Medio · Física (Formación Diferenciada) · 2027 — borrador; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD II: Fuerzas centrales: ¿de qué tratan y cómo se manifiestan en mi vida?'
+  profesor: Felipe Jiménez
+  curso: Cuarto Medio
+  asignatura: Física
+  mes: Mayo y junio
+proposito: Esta unidad busca que los estudiantes expliquen situaciones y fenómenos cotidianos y científicos a partir
+  de los efectos de fuerzas centrales, considerando interrogantes como ¿qué fenómenos cotidianos son efectos de fuerzas
+  centrales?, ¿cómo las ciencias y la tecnología emplean ese conocimiento? y ¿cómo es posible que dos cuerpos interactúen
+  a distancia?
+objetivos:
+- oa: OA3
+  texto: Analizar el movimiento de cuerpos bajo la acción de una fuerza central en diversas situaciones cotidianas
+    o fenómenos naturales, con base en conceptos y modelos de la mecánica clásica.
+- oa: OA6
+  texto: Valorar la importancia de la integración de los conocimientos de la física con otras ciencias para el análisis
+    y la propuesta de soluciones a problemas actuales, considerando las implicancias éticas, sociales y ambientales.
+duracion: 8 semanas
+semanas:
+- semana: 1
+  oa:
+  - OA3
+  tema: Diagnóstico y repaso de dinámica
+  actividades: 'Diagnóstico de fuerzas y trayectorias. Repaso de la segunda ley de Newton y diagramas de cuerpo libre
+    con situaciones cotidianas (auto en una curva de cerro, ciclista en velódromo); una incluye movimiento circular.
+    Ticket de salida: DCL de un satélite en órbita.'
+  objetivos_especificos: Representar las fuerzas que actúan sobre un cuerpo mediante diagramas de cuerpo libre.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Diagnóstico (sin nota) y ticket de salida
+- semana: 2
+  oa:
+  - OA3
+  tema: Movimiento curvo y circular uniforme
+  actividades: 'Actividad 1 del programa: estudio de casos de movimientos curvos (lanzamiento, rueda, curva). Cinemática
+    vectorial básica. Laboratorio con trompos o carretes y cronómetro: medir período y frecuencia, calcular rapidez
+    angular y tangencial.'
+  objetivos_especificos: Describir el movimiento circular uniforme mediante período, frecuencia, rapidez angular y
+    tangencial.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Tabla de datos y ejercicios resueltos
+- semana: 3
+  oa:
+  - OA3
+  tema: Aceleración y fuerza centrípeta
+  actividades: 'Actividad 1 del programa: experimento con hilo y masa (80-150 g); variar radio y masa, medir 10 vueltas
+    y calcular la fuerza centrípeta. Análisis: ¿qué pasa con la fuerza al doblar el radio? Problemas de curvas peraltadas
+    y juegos mecánicos.'
+  objetivos_especificos: Aplicar el modelo de fuerza centrípeta para resolver problemas de movimiento circular.
+  bloom: Aplicar
+  evaluacion_formativa: Informe breve del experimento y guía de problemas (OA3-i2)
+- semana: 4
+  oa:
+  - OA3
+  tema: Ley de gravitación universal
+  actividades: 'Actividad 2 del programa: lectura comentada de un fragmento adaptado de los Principia y tarjetas
+    para reconstruir F = GMm/r². Cálculo de la fuerza Tierra-Luna, Tierra-Sol y entre dos personas. Divulgación de
+    los alcances de la ley (mareas, órbitas).'
+  objetivos_especificos: Explicar la interacción gravitacional entre cuerpos mediante la ley de gravitación universal.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Ejercicios graduados y reflexión escrita
+- semana: 5
+  oa:
+  - OA3
+  tema: Campo gravitacional y órbitas
+  actividades: 'Actividad 2 del programa: campo gravitacional (g = GM/r²), líneas de campo en papel cuadriculado
+    y analogía con la fuerza eléctrica. Leyes de Kepler a partir de datos del sistema solar y rapidez orbital.'
+  objetivos_especificos: Analizar la interacción a distancia y el movimiento orbital con conceptos de la mecánica
+    clásica.
+  bloom: Analizar
+  evaluacion_formativa: 'Evaluación N°1 (OA3): prueba de resolución de problemas (OA3-i2, OA3-i3)'
+- semana: 6
+  oa:
+  - OA3
+  tema: Modelizar los efectos de las fuerzas centrales
+  actividades: 'Actividad 3 del programa: resolución de desafíos por equipos (¿por qué no cae la Luna?, energía de
+    una órbita, rapidez de escape). Maqueta con tela elástica y bolitas para modelar órbitas; discusión de sus límites
+    como modelo.'
+  objetivos_especificos: Modelizar fenómenos que evidencian la relación entre fuerzas centrales y movimiento.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Desafíos resueltos y análisis de límites del modelo (OA3-i1)
+- semana: 7
+  oa:
+  - OA3
+  - OA6
+  tema: Satélites artificiales
+  actividades: 'Actividad 4 del programa: ¿cómo y para qué poner un satélite en órbita? Tipos de órbitas (baja, geoestacionaria,
+    polar) y usos: GPS, meteorología, FASat-Charlie. Debate sobre basura espacial y constelaciones de satélites que
+    afectan la astronomía en el norte de Chile.'
+  objetivos_especificos: Analizar implicancias sociales, económicas, éticas y ambientales de proyectos que requieren
+    conocer la acción de fuerzas centrales.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Ficha de debate con argumentos y contraargumentos (OA6-i1, OA6-i3)
+- semana: 8
+  oa:
+  - OA3
+  - OA6
+  tema: 'Evaluación: fuerzas centrales en diversos contextos'
+  actividades: 'Actividad de Evaluación del programa: por equipos eligen un contexto (deporte, satélites, átomo de
+    Bohr, mareas) y elaboran un modelo explicativo con cálculos, integrando otras ciencias, y una propuesta sobre
+    sus implicancias.'
+  objetivos_especificos: Evaluar fenómenos y tecnologías basados en fuerzas centrales integrando conocimientos de
+    la física y otras ciencias.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: 'Evaluación N°2 (OA3, OA6): proyecto con presentación y rúbrica (OA3-i1, OA3-i2, OA6-i1,
+    OA6-i2)'
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: Las semanas 1 a 3 retoman lo esencial de las sesiones de inducción de 2024 (DCL, cinemática circular, hilo
+    y masa) dentro de la unidad, porque el programa no da horas extra para ellas. Desde ahí se avanza a aplicar la
+    gravitación, analizar órbitas y cerrar evaluando tecnologías satelitales. Las actividades privilegian materiales
+    simples y papel, como en 2024.

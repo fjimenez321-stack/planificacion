@@ -39,8 +39,8 @@ Toda planificación respeta **exactamente** el formato institucional de `formato
 
 ```
 formato/              plantilla .docx + especificación del formato
-scripts/              generar_docx.py (genera y valida) · programas/extraer_tablas.py · programas/extraer_actividades.py (programas 2021 de 3° y 4° medio)
-programas/<nivel>/    programa oficial completo por nivel (1M, 2M, 3M, 5B, 6B…)
+scripts/              generar_docx.py (genera y valida) · programas/extraer_tablas.py · programas/extraer_actividades.py (programas 2021 de 3° y 4° medio) · programas/extraer_actividades_fisica.py (Física 3°-4° medio)
+programas/<nivel>/    programa oficial completo por nivel (1M, 2M, 3M, 4M, 5B, 6B…)
   programa.json       ejes → unidades → OA → indicadores (con id), para análisis
   oa.md               lo mismo, legible
   fuente/programa.pdf PDF del Mineduc (actividades sugeridas, ejemplos de evaluación)
@@ -64,6 +64,7 @@ Código de curso: `<nivel><M|B>-<asignatura>`, por ejemplo `2M-fisica`, `1M-biol
 | 5B | Programa CN 5° básico (2012) | `5B-biologia`, `5B-fisica` (separado por ejes) |
 | 6B | Programa CN 6° básico (2012) | `6B-biologia`, `6B-fisica` (separado por ejes) |
 | 3M | Programa Biología de los Ecosistemas 3° o 4° medio (2021) | `3M-biologia-ecosistemas` (indicadores por actividad; ver `programas/3M/oa.md`) |
+| 4M | Programa Física 3° o 4° medio, Formación Diferenciada (2021) | `4M-fisica` (indicadores por actividad; ver `programas/4M/oa.md`) |
 
 Las unidades del programa son una **propuesta** del Mineduc. Felipe puede reordenarlas, pero todos los OA del año deben quedar cubiertos.
 Para planificar actividades, revisa primero las "Sugerencias de actividades" y los "Ejemplos de evaluación" del PDF (`pdftotext -layout`). Adáptalos; no los copies enteros.
