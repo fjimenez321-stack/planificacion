@@ -1,0 +1,105 @@
+# Tercero Medio · Biología de los Ecosistemas · 2027 — borrador; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD I: Analizando el estado actual de la biodiversidad'
+  profesor: Felipe Jiménez
+  curso: Tercero Medio
+  asignatura: Biología de los Ecosistemas
+  mes: Marzo y abril
+proposito: Se pretende que los estudiantes reconozcan la importancia de la biodiversidad y su estado actual a la
+  luz de la evidencia sobre el origen de la vida y la evolución, analicen los factores climáticos y ambientales
+  que la han afectado en el tiempo y el impacto de la especie humana, con casos de Chile y de la Región de Valparaíso.
+objetivos:
+- oa: OA1
+  texto: Explicar el estado de la biodiversidad actual a partir de teorías y evidencias científicas sobre el origen
+    de la vida, la evolución y la intervención humana.
+duracion: 8 semanas
+semanas:
+- semana: 1
+  oa:
+  - OA1
+  tema: ¿Cuánta vida hay aquí? Niveles de biodiversidad
+  actividades: 'Diagnóstico: estimación de especies del barrio, de la región y de Chile, y mapa K-W-L de la unidad.
+    Biodiversidad genética («biodiversidad de aula»), de especies y de ecosistemas con ejemplos chilenos. Inicio
+    de la bitácora de la unidad.'
+  objetivos_especificos: Reconocer los tres niveles de biodiversidad en ejemplos del entorno local.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Mapa K-W-L inicial y ticket de salida
+- semana: 2
+  oa:
+  - OA1
+  tema: Reflexiones sobre el origen de la vida
+  actividades: 'Actividad 1 del programa: ¿qué es estar vivo? (virus, fuego, semilla, hongo). Hipótesis del origen
+    de la vida (Oparin-Haldane, panspermia) y análisis de los datos de Miller-Urey. Cosmovisiones de pueblos originarios
+    y diferencia entre relato y teoría científica. Modelo grupal de ser vivo.'
+  objetivos_especificos: Explicar las principales hipótesis del origen de la vida y las evidencias que las sustentan.
+  bloom: Comprender
+  evaluacion_formativa: Modelo de ser vivo expuesto y retroalimentado entre pares
+- semana: 3
+  oa:
+  - OA1
+  tema: Evidencias de la evolución
+  actividades: 'Actividad 2 del programa: endosimbiosis (modelo con plastilina), anatomía comparada y embriología
+    con láminas, comparación de secuencias de ADN simplificadas y dendrograma, registro fósil y extinciones masivas
+    en una línea de tiempo.'
+  objetivos_especificos: Interpretar evidencias anatómicas, moleculares y fósiles del parentesco entre especies.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Dendrograma con argumento escrito
+- semana: 4
+  oa:
+  - OA1
+  tema: Selección natural, especiación y extinción
+  actividades: 'Simulación «porotos y pinzas» con registro por generación y gráfico de cambio de rasgos. Darwin
+    y Wallace. Relación entre cambios ambientales y procesos de especiación y extinción (casos de islas: Juan Fernández).'
+  objetivos_especificos: Aplicar el modelo de selección natural para explicar cambios en poblaciones y la relación
+    entre ambiente, especiación y extinción.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Gráfico de generaciones con interpretación escrita
+- semana: 5
+  oa:
+  - OA1
+  tema: 'El valor de la biodiversidad: salida al borde costero'
+  actividades: 'Actividad 3 del programa. Salida al borde costero de Valparaíso (Barón o intermareal rocoso): muestreo
+    de organismos por cuadrantes y registro en bitácora de campo. Valor ecológico, cultural y económico de la biodiversidad
+    observada.'
+  objetivos_especificos: Analizar la biodiversidad de un ecosistema costero local a partir de registros propios.
+  bloom: Analizar
+  evaluacion_formativa: Bitácora de campo revisada con lista de cotejo
+- semana: 6
+  oa:
+  - OA1
+  tema: 'Estado actual: ¿hasta dónde conocemos?'
+  actividades: 'Actividad 4 del programa: datos de la Lista Roja de la UICN, el Informe Planeta Vivo (WWF) y el
+    IPBES; especies amenazadas de Chile (MMA). Rotación por estaciones de las causas de pérdida (cambio de hábitat,
+    invasoras, contaminación, sobreexplotación, cambio climático) con casos regionales.'
+  objetivos_especificos: Analizar evidencias sobre el estado de la biodiversidad a escala local y global.
+  bloom: Analizar
+  evaluacion_formativa: Cuadro comparativo de causas con coevaluación
+- semana: 7
+  oa:
+  - OA1
+  tema: 'Controversias: biodiversidad y desarrollo'
+  actividades: 'Debate estructurado sobre el complejo industrial Quintero-Puchuncaví (roles: industria, comunidad
+    y ecosistema, panel de arbitraje). Estrategias de conservación: áreas protegidas, restauración y corredores
+    biológicos.'
+  objetivos_especificos: Evaluar implicancias sociales, económicas, éticas y ambientales de las acciones humanas
+    sobre los ecosistemas.
+  bloom: Evaluar
+  evaluacion_formativa: Rúbrica de argumentación del debate
+- semana: 8
+  oa:
+  - OA1
+  tema: 'Evaluación: el valor de la biodiversidad'
+  actividades: 'Actividad de Evaluación del programa: ensayo sobre la relación entre el ser humano y la biodiversidad,
+    con un modelo que compara la biodiversidad pasada y presente. Cierre del K-W-L.'
+  objetivos_especificos: Argumentar la importancia de la biodiversidad usando evidencias sobre su origen, evolución
+    y estado actual.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: 'Evaluación sumativa (OA1): ensayo y modelo con rúbrica (OA1-i1 a OA1-i4)'
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: La unidad parte reconociendo y explicando (niveles, origen de la vida), aplica modelos de evolución, analiza
+    datos propios y globales, y cierra evaluando controversias y argumentando en un ensayo. La salida de la semana
+    5 alimenta las semanas 6 a 8.

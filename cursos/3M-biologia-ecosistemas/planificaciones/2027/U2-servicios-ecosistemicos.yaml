@@ -1,0 +1,105 @@
+# Tercero Medio · Biología de los Ecosistemas · 2027 — borrador; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD II: Analizando la relación entre los servicios ecosistémicos y la sociedad'
+  profesor: Felipe Jiménez
+  curso: Tercero Medio
+  asignatura: Biología de los Ecosistemas
+  mes: Mayo y junio
+proposito: Se pretende que los estudiantes comprendan cómo funcionan los sistemas naturales, desde la bioenergética
+  celular hasta el flujo de materia y energía y la dinámica de poblaciones, y cómo de ese funcionamiento dependen
+  los servicios ecosistémicos que sostienen el bienestar de las personas, con ejemplos del bosque esclerófilo, la
+  corriente de Humboldt y la cuenca del Aconcagua.
+objetivos:
+- oa: OA2
+  texto: Comprender la relación entre la biodiversidad, el funcionamiento de los sistemas naturales y la provisión
+    de servicios que estos brindan al bienestar de las personas y la sociedad, considerando aspectos de bioenergética,
+    dinámica de poblaciones y flujos de materia y energía como factores explicativos subyacentes.
+duracion: 8 semanas
+semanas:
+- semana: 1
+  oa:
+  - OA2
+  tema: ¿Cómo funcionan los sistemas naturales? Fotosíntesis
+  actividades: 'Actividad 1 del programa: experimento de discos de hoja flotantes (o Elodea) con distintas intensidades
+    de luz; registro de datos y gráfico. Relación entre fotosíntesis y los beneficios que entregan los organismos
+    fotosintéticos a la comunidad.'
+  objetivos_especificos: Describir la transformación de energía en la fotosíntesis a partir de datos experimentales.
+  bloom: Comprender
+  evaluacion_formativa: Informe breve de laboratorio
+- semana: 2
+  oa:
+  - OA2
+  tema: 'Respiración celular: diseño experimental'
+  actividades: 'Investigación con levaduras (globo y botella) variando la temperatura o el azúcar: los equipos plantean
+    pregunta, variables e hipótesis, registran y comparan. Relación entre fotosíntesis y respiración.'
+  objetivos_especificos: Planificar y desarrollar una investigación sobre transformaciones energéticas a nivel celular.
+  bloom: Aplicar
+  evaluacion_formativa: Diseño experimental revisado con lista de cotejo
+- semana: 3
+  oa:
+  - OA2
+  tema: Flujo de energía en el ecosistema
+  actividades: 'Actividad 2 del programa: redes tróficas del bosque esclerófilo y de la corriente de Humboldt; pirámides
+    de energía y regla del 10 %. Simulador del bosque esclerófilo (El Mundo de Felipe).'
+  objetivos_especificos: Representar el flujo de energía entre niveles tróficos en un ecosistema chileno.
+  bloom: Aplicar
+  evaluacion_formativa: Modelo de red trófica con retroalimentación
+- semana: 4
+  oa:
+  - OA2
+  tema: Ciclos biogeoquímicos
+  actividades: 'Ciclos del carbono, nitrógeno y agua: mapa mental por equipos y conexión con la cuenca del Aconcagua
+    (nieve, ríos, agricultura). Relación entre bioenergética celular y ciclo del carbono.'
+  objetivos_especificos: Explicar cómo circula la materia en los ecosistemas mediante los ciclos biogeoquímicos.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Mapa mental evaluado con lista de cotejo
+- semana: 5
+  oa:
+  - OA2
+  tema: 'Dinámica de poblaciones I: potencial biótico'
+  actividades: 'Actividad 3 del programa: potencial biótico y resistencia ambiental. Simulador de crecimiento de
+    conejos (El Mundo de Felipe) y montaje del cultivo de levaduras para medir crecimiento durante dos semanas.
+    Curva J.'
+  objetivos_especificos: Relacionar el potencial biótico y la resistencia ambiental con el crecimiento de una población.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: Guía del simulador
+- semana: 6
+  oa:
+  - OA2
+  tema: 'Dinámica de poblaciones II: capacidad de carga'
+  actividades: 'Simulador de poblaciones (r, K, sequía) con casos locales: chaqueta amarilla, castor en Tierra del
+    Fuego, anchoveta en la corriente de Humboldt. Análisis de los datos del cultivo de levaduras. Curva S y modelo
+    logístico.'
+  objetivos_especificos: Analizar variaciones en el crecimiento de poblaciones y los factores que las limitan.
+  bloom: Analizar
+  evaluacion_formativa: Guía de capacidad de carga
+- semana: 7
+  oa:
+  - OA2
+  tema: 'Servicios ecosistémicos: ¿para qué y hasta dónde?'
+  actividades: 'Actividad 4 del programa: servicios de provisión, regulación, culturales y de soporte en ejemplos
+    regionales (bosque esclerófilo, humedales, Lago Peñuelas, borde costero). Infografía de un servicio y de lo
+    que pasaría si se pierde.'
+  objetivos_especificos: Argumentar la importancia de los ecosistemas para el bienestar de las personas mediante
+    sus servicios.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Infografía con coevaluación
+- semana: 8
+  oa:
+  - OA2
+  tema: 'Evaluación: factores antrópicos y servicios ecosistémicos'
+  actividades: 'Actividad de Evaluación del programa: caso regional (megasequía en la cuenca del Aconcagua o Lago
+    Peñuelas). Modelo de flujos de materia y energía del caso y argumentación sobre los servicios afectados.'
+  objetivos_especificos: Evaluar cómo los factores antrópicos alteran el funcionamiento de un sistema natural y
+    los servicios que provee.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: 'Evaluación sumativa (OA2): modelo y argumentación de caso con rúbrica (OA2-i1, OA2-i2,
+    OA2-i5)'
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: La unidad va de comprender procesos celulares a aplicarlos en investigaciones propias, analizar poblaciones
+    con simuladores y datos reales, y cerrar evaluando un caso regional. En 2026 la dinámica de poblaciones se trabajó
+    en la Unidad 4 como refuerzo; aquí queda en su lugar del programa.

@@ -1,0 +1,106 @@
+# Tercero Medio · Biología de los Ecosistemas · 2027 — borrador; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD IV: Integrando la biología con otras ciencias para dar solución a problemas'
+  profesor: Felipe Jiménez
+  curso: Tercero Medio
+  asignatura: Biología de los Ecosistemas
+  mes: Octubre y noviembre
+proposito: Se espera que los estudiantes valoren la integración de la biología con otras ciencias para comprender
+  y proponer soluciones a problemas actuales de los sistemas naturales de la región, como la sequía, los incendios
+  forestales y el uso del agua de la cuenca del Aconcagua, considerando sus implicancias éticas, sociales y ambientales.
+objetivos:
+- oa: OA5
+  texto: Valorar la importancia de la integración de los conocimientos de la biología con otras ciencias para el
+    análisis y la propuesta de soluciones a problemas actuales presentes en sistemas naturales, considerando las
+    implicancias éticas, sociales y ambientales.
+duracion: 8 semanas
+semanas:
+- semana: 1
+  oa:
+  - OA5
+  tema: ¡Despierta! Problemas socioambientales locales
+  actividades: 'Actividad 1 del programa: lluvia de ideas y mapa de problemas regionales (sequía, incendios, contaminación,
+    residuos). Contemplación de obras de Land Art y conversatorio sobre la relación humana con la naturaleza. Formulación
+    de preguntas investigables.'
+  objetivos_especificos: Formular preguntas sobre problemas actuales de los sistemas naturales a partir de la observación
+    de fenómenos.
+  bloom: Comprender
+  evaluacion_formativa: Mapa conceptual colaborativo y preguntas en bitácora
+- semana: 2
+  oa:
+  - OA5
+  tema: Biología, física y química en el ecosistema
+  actividades: 'Laboratorio interdisciplinario: medición de temperatura, humedad y pH del suelo en distintos sectores
+    del colegio y relación con los organismos presentes. «Retrato físico-químico» del ecosistema local.'
+  objetivos_especificos: Relacionar variables físicas y químicas del ambiente con los organismos presentes.
+  bloom: Aplicar
+  evaluacion_formativa: Registro de laboratorio con lista de cotejo
+- semana: 3
+  oa:
+  - OA5
+  tema: La cuenca del Aconcagua como sistema
+  actividades: 'Esquema 3D de la cuenca: divisoria de aguas, área aportante y ruta del agua desde la Laguna del
+    Inca. Preparación de la salida en la bitácora: pregunta, variables, hipótesis y roles.'
+  objetivos_especificos: Analizar la cuenca como un sistema que conecta montaña, valle y costa.
+  bloom: Comprender / Aplicar
+  evaluacion_formativa: 'Bitácora: sección A (pregunta, variables e hipótesis)'
+- semana: 4
+  oa:
+  - OA5
+  tema: 'Salida de campo: cuenca del Aconcagua'
+  actividades: 'Salida a la alta cuenca (Laguna del Inca, Portillo): observación en 2–3 puntos seguros según la
+    pregunta de cada equipo (ecología, agua y geografía, ingeniería, física o agua y sociedad). Registro de observaciones
+    y evidencias.'
+  objetivos_especificos: Recoger evidencias en terreno para responder una pregunta de investigación.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: 'Bitácora: sección B (puntos de observación)'
+- semana: 5
+  oa:
+  - OA5
+  tema: De las evidencias a la explicación
+  actividades: Análisis de los registros, discusión, conclusión y síntesis 2+8. Estructuración de la presentación
+    con prompt de IA como editor y marca de agua del equipo. Presentaciones breves por equipo.
+  objetivos_especificos: Analizar evidencias propias para construir y comunicar una explicación científica.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Presentación de la investigación con rúbrica y autoevaluación
+- semana: 6
+  oa:
+  - OA5
+  tema: 'Controversia y ética: incendios en verano'
+  actividades: 'Actividad 2 del programa. Debate «Incendios en verano: ¿qué nos enseña la biología?» en la herramienta
+    de debates (equipos Bosque Nativo, Prevención, Comité y Prensa), con evidencia regional del megaincendio de
+    2024.'
+  objetivos_especificos: Evaluar soluciones a un problema socioambiental considerando implicancias éticas, económicas,
+    sociales y ambientales.
+  bloom: Evaluar
+  evaluacion_formativa: Rúbrica del comité y bitácora del debate
+- semana: 7
+  oa:
+  - OA5
+  tema: 'Por ti, las nuevas generaciones: proyecto de solución'
+  actividades: 'Actividades 3 y 4 del programa: diseño de una propuesta para un problema local (agua, incendios,
+    residuos o biodiversidad del colegio) que integre al menos dos disciplinas. Avance con retroalimentación entre
+    equipos.'
+  objetivos_especificos: Diseñar un proyecto que integre conocimientos de distintas ciencias para resolver un problema
+    ambiental local.
+  bloom: Crear
+  evaluacion_formativa: Avance del proyecto con retroalimentación
+- semana: 8
+  oa:
+  - OA5
+  tema: 'Evaluación: el rol de la ciudadanía'
+  actividades: 'Actividad de Evaluación del programa: exposición de proyectos (presentación oral, instalación o
+    mural) y bitácora final reflexiva. Conversatorio de cierre del año.'
+  objetivos_especificos: Argumentar la importancia de integrar la biología con otras ciencias para proponer soluciones
+    a problemas socioambientales.
+  bloom: Evaluar / Crear
+  evaluacion_formativa: 'Evaluación sumativa (OA5): proyecto y exposición con rúbrica (OA5-i1 a OA5-i7); coevaluación
+    y autoevaluación'
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: 'La unidad avanza de comprender problemas locales a aplicar mediciones e investigar en terreno, evaluar
+    una controversia real y crear un proyecto propio. Incorpora lo que funcionó en 2026: la salida a la cuenca del
+    Aconcagua con bitácora digital y el debate sobre incendios.'

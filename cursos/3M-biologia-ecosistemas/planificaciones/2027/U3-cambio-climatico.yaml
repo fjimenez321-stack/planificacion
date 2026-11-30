@@ -1,0 +1,107 @@
+# Tercero Medio · Biología de los Ecosistemas · 2027 — borrador; editar aquí.
+estado: borrador
+version: 1
+anio: 2027
+encabezado:
+  unidad: 'UNIDAD III: Investigando evidencias del cambio climático para generar conciencia ambiental'
+  profesor: Felipe Jiménez
+  curso: Tercero Medio
+  asignatura: Biología de los Ecosistemas
+  mes: Julio a septiembre
+proposito: Se pretende que los estudiantes expliquen el cambio climático a partir de evidencias y modelos, analicen
+  sus efectos sobre la biodiversidad, la productividad biológica y la resiliencia de los ecosistemas de Chile, e
+  investiguen y comuniquen cómo la ciencia y la tecnología permiten prevenir, mitigar o adaptarse a sus efectos.
+objetivos:
+- oa: OA3
+  texto: Explicar los efectos del cambio climático sobre la biodiversidad, la productividad biológica y la resiliencia
+    de los ecosistemas, así como sus consecuencias sobre los recursos naturales, las personas y el desarrollo sostenible.
+- oa: OA4
+  texto: Investigar y comunicar cómo la sociedad, mediante la ciencia y la tecnología, puede prevenir, mitigar o
+    reparar los efectos del cambio climático sobre los componentes y procesos biológicos de los sistemas naturales.
+duracion: 8 semanas
+semanas:
+- semana: 1
+  oa:
+  - OA3
+  tema: Tiempo, clima y cambio climático
+  actividades: 'Actividad 1 del programa: diferencia entre tiempo atmosférico y clima, factores del clima. Encuesta
+    diagnóstica y mapa conceptual colaborativo sobre causas del cambio climático. Búsqueda guiada de fuentes y evaluación
+    de su validez.'
+  objetivos_especificos: Distinguir tiempo atmosférico de clima e identificar las causas del cambio climático.
+  bloom: Recordar / Comprender
+  evaluacion_formativa: Mapa conceptual inicial
+- semana: 2
+  oa:
+  - OA3
+  tema: Evidencias y modelos del cambio climático
+  actividades: 'Actividad 2 del programa: gráficos del IPCC (temperatura, CO2, nivel del mar) y simulador del efecto
+    invernadero (PhET). Relación entre actividad humana, contaminación y efecto invernadero.'
+  objetivos_especificos: Explicar el cambio climático a partir de modelos y de datos de temperatura y CO2.
+  bloom: Comprender / Analizar
+  evaluacion_formativa: Guía de interpretación de gráficos
+- semana: 3
+  oa:
+  - OA3
+  tema: Efectos en atmósfera, océano y ecosistemas
+  actividades: Experimento de acidificación (CO2 en agua con indicador de repollo morado). Corriente de Humboldt,
+    nivel del mar y megasequía. Glaciar Echaurren y disponibilidad de agua en la región.
+  objetivos_especificos: Describir los efectos del cambio climático en la atmósfera, la hidrósfera y los recursos
+    naturales.
+  bloom: Aplicar / Analizar
+  evaluacion_formativa: Informe del experimento
+- semana: 4
+  oa:
+  - OA3
+  tema: Biodiversidad, productividad y resiliencia
+  actividades: 'Actividad 3 del programa: casos del bosque esclerófilo y del borde costero ante sequía e incendios.
+    Relación entre diversidad biológica y resiliencia. Salida a una reserva o al Jardín Botánico con guía de observación.'
+  objetivos_especificos: Analizar cómo la diversidad biológica aporta resiliencia y cómo el clima afecta la productividad
+    biológica.
+  bloom: Analizar
+  evaluacion_formativa: Bitácora de observación
+- semana: 5
+  oa:
+  - OA3
+  tema: Consecuencias en las personas y el desarrollo sostenible
+  actividades: Análisis de reportes del IPCC y de datos de vulnerabilidad de Chile; agua, agricultura y salud. Evaluación
+    del OA3 con un caso nuevo.
+  objetivos_especificos: Evaluar las consecuencias del cambio climático sobre los recursos naturales, las personas
+    y el desarrollo sostenible.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: 'Evaluación sumativa (OA3): análisis de caso con preguntas de desarrollo (OA3-i1 a OA3-i5)'
+- semana: 6
+  oa:
+  - OA4
+  tema: Ciencia y tecnología frente al cambio climático
+  actividades: 'Actividad 4 del programa: biomímesis y soluciones inspiradas en la naturaleza. Lectura crítica de
+    un artículo científico sobre mitigación o adaptación (alcances y limitaciones). Ley Marco de Cambio Climático
+    (Ley 21.455).'
+  objetivos_especificos: Investigar cómo la ciencia y la tecnología permiten prevenir, mitigar o adaptarse a los
+    efectos del cambio climático.
+  bloom: Analizar / Evaluar
+  evaluacion_formativa: Ficha de lectura crítica de artículo
+- semana: 7
+  oa:
+  - OA3
+  - OA4
+  tema: Midiendo nuestra huella de carbono
+  actividades: 'Actividad de Evaluación del programa: cálculo de la huella de carbono personal y del colegio; identificación
+    de las mayores fuentes y propuesta de reducción con metas medibles.'
+  objetivos_especificos: Aplicar el cálculo de huella de carbono para proponer medidas de mitigación en el entorno
+    escolar.
+  bloom: Aplicar / Crear
+  evaluacion_formativa: Planilla de huella de carbono con retroalimentación
+- semana: 8
+  oa:
+  - OA4
+  tema: Comunicar para actuar
+  actividades: Diseño y presentación de una campaña o prototipo (afiche, cápsula, app simple o intervención en el
+    colegio) con base en la huella calculada. Feria de presentación con coevaluación y autoevaluación.
+  objetivos_especificos: Diseñar y comunicar soluciones locales frente a los efectos del cambio climático.
+  bloom: Crear
+  evaluacion_formativa: 'Evaluación sumativa (OA4): proyecto de comunicación con rúbrica (OA4-i1 a OA4-i3)'
+nota:
+  titulo: Nota sobre la gradación de Bloom
+  texto: El OA3 progresa de comprender causas y modelos a analizar efectos y evaluar consecuencias, con su sumativa
+    en la semana 5. El OA4 retoma desde el análisis de soluciones científicas y termina creando y comunicando una
+    propuesta propia.

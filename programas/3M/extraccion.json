@@ -1,0 +1,6 @@
+{
+ "fuente": "programas/3M/fuente/programa.txt",
+ "metodo": "texto",
+ "script": "scripts/programas/extraer_actividades.py",
+ "nota": "El PDF original no estaba disponible: se usó el texto extraído del PDF. Este programa no trae tablas OA | indicadores; los indicadores se toman de cada actividad y de la Actividad de Evaluación de la unidad."
+}

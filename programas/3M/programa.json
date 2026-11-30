@@ -1,0 +1,634 @@
+{
+ "nivel": "3° Medio",
+ "asignatura": "Biología de los Ecosistemas",
+ "fuente": "Programa de Estudio Biología de los Ecosistemas 3° o 4° medio (Mineduc, Unidad de Currículum y Evaluación, febrero 2021)",
+ "habilidades": [
+  {
+   "oa": "OAa",
+   "texto": "Formular preguntas y problemas sobre tópicos científicos de interés, a partir de la observación de fenómenos y/o la exploración de diversas fuentes."
+  },
+  {
+   "oa": "OAb",
+   "texto": "Planificar y desarrollar investigaciones que permitan recoger evidencias y contrastar hipótesis, con apoyo de herramientas tecnológicas y matemáticas."
+  },
+  {
+   "oa": "OAc",
+   "texto": "Describir patrones, tendencias y relaciones entre datos, información y variables."
+  },
+  {
+   "oa": "OAd",
+   "texto": "Analizar las relaciones entre las partes de un sistema en fenómenos y problemas de interés, a partir de tablas, gráficos, diagramas y modelos."
+  },
+  {
+   "oa": "OAe",
+   "texto": "Construir, usar y comunicar argumentos científicos."
+  },
+  {
+   "oa": "OAf",
+   "texto": "Desarrollar y usar modelos basados en evidencia, para predecir y explicar mecanismos y fenómenos naturales."
+  },
+  {
+   "oa": "OAg",
+   "texto": "Diseñar proyectos para encontrar soluciones a problemas, usando la imaginación y la creatividad."
+  },
+  {
+   "oa": "OAh",
+   "texto": "Evaluar la validez de información proveniente de diversas fuentes, distinguiendo entre evidencia científica e interpretación, y analizar sus alcances y limitaciones."
+  },
+  {
+   "oa": "OAi",
+   "texto": "Analizar críticamente implicancias sociales, económicas, éticas y ambientales de problemas relacionados con controversias públicas que involucran ciencia y tecnología."
+  }
+ ],
+ "unidades": [
+  {
+   "eje": "Biología de los Ecosistemas",
+   "unidad": 1,
+   "nombre": "Analizando el estado actual de la biodiversidad",
+   "oa": [
+    {
+     "oa": "OA1",
+     "texto": "Explicar el estado de la biodiversidad actual a partir de teorías y evidencias científicas sobre el origen de la vida, la evolución y la intervención humana.",
+     "indicadores": [
+      {
+       "id": "OA1-i1",
+       "texto": "Explican la importancia de la biodiversidad para el sostenimiento de la vida en el planeta.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA1-i2",
+       "texto": "Comparan, mediante el uso de modelos, la biodiversidad pasada y presente y reconocen la importancia del entorno natural y sus recursos.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA1-i3",
+       "texto": "Analizan evidencias sobre el estado actual de la biodiversidad a escala local y global.",
+       "origen": [
+        "Evaluación",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA1-i4",
+       "texto": "Analizan críticamente implicancias sociales, económicas, éticas y ambientales de las acciones humanas en los ecosistemas, considerando datos como la extinción de especies en las últimas décadas.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA1-i5",
+       "texto": "Formulan preguntas sobre el origen de la vida y la evolución de organismos.",
+       "origen": [
+        "Actividad 1"
+       ]
+      },
+      {
+       "id": "OA1-i6",
+       "texto": "Describen teorías y evidencias que explican el origen de la vida y la evolución de organismos.",
+       "origen": [
+        "Actividad 1",
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA1-i7",
+       "texto": "Analizan las relaciones entre las condiciones ambientales y los procesos de especiación y extinción.",
+       "origen": [
+        "Actividad 2"
+       ]
+      }
+     ]
+    }
+   ],
+   "habilidades": [
+    "OAa",
+    "OAd",
+    "OAe",
+    "OAf",
+    "OAi"
+   ],
+   "actividades": [
+    {
+     "n": 1,
+     "tipo": "actividad",
+     "titulo": "Reflexiones sobre el origen de la vida",
+     "oa": [
+      "OA1",
+      "OAa",
+      "OAd",
+      "OAf",
+      "OAi"
+     ],
+     "horas": 10
+    },
+    {
+     "n": 2,
+     "tipo": "actividad",
+     "titulo": "Contrastando teorías y evidencias de la evolución",
+     "oa": [
+      "OA1",
+      "OAa",
+      "OAd",
+      "OAf",
+      "OAi"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 3,
+     "tipo": "actividad",
+     "titulo": "Reflexionando sobre el valor de la biodiversidad",
+     "oa": [
+      "OA1",
+      "OAa",
+      "OAd",
+      "OAf",
+      "OAi"
+     ],
+     "horas": 8
+    },
+    {
+     "n": 4,
+     "tipo": "actividad",
+     "titulo": "Estado actual de la biodiversidad: ¿hasta dónde conocemos?",
+     "oa": [
+      "OA1",
+      "OAa",
+      "OAd",
+      "OAe",
+      "OAf",
+      "OAi"
+     ],
+     "horas": 10
+    },
+    {
+     "n": null,
+     "tipo": "evaluacion",
+     "titulo": "El valor de la biodiversidad",
+     "oa": [
+      "OA1",
+      "OAa",
+      "OAd",
+      "OAe",
+      "OAf",
+      "OAi"
+     ],
+     "horas": 10
+    }
+   ]
+  },
+  {
+   "eje": "Biología de los Ecosistemas",
+   "unidad": 2,
+   "nombre": "Analizando la relación entre los servicios ecosistémicos y la sociedad",
+   "oa": [
+    {
+     "oa": "OA2",
+     "texto": "Comprender la relación entre la biodiversidad, el funcionamiento de los sistemas naturales y la provisión de servicios que estos brindan al bienestar de las personas y la sociedad, considerando aspectos de bioenergética, dinámica de poblaciones y flujos de materia y energía como factores explicativos subyacentes.",
+     "indicadores": [
+      {
+       "id": "OA2-i1",
+       "texto": "Representan con modelos los flujos y transformaciones de la energía y la materia en los ecosistemas, considerando la bioenergética celular y los ciclos biogeoquímicos.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA2-i2",
+       "texto": "Argumentan cómo los ecosistemas brindan bienestar a las personas mediante diversos servicios de provisión, regulación, culturales y de soporte.",
+       "origen": [
+        "Evaluación",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA2-i3",
+       "texto": "Planifican y desarrollan investigaciones experimentales con transformaciones energéticas a nivel celular.",
+       "origen": [
+        "Actividad 1"
+       ]
+      },
+      {
+       "id": "OA2-i4",
+       "texto": "Describen relaciones entre la bioenergética celular de organismos fotosintéticos y los beneficios que estos brindan a la comunidad.",
+       "origen": [
+        "Actividad 1"
+       ]
+      },
+      {
+       "id": "OA2-i5",
+       "texto": "Analizan relaciones entre las variaciones en el crecimiento de las poblaciones en el tiempo y factores de cambio que influyen en ellas.",
+       "origen": [
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA2-i6",
+       "texto": "Evalúan implicancias ambientales, económicas, éticas y sociales de problemas que afectan a ecosistemas de Chile.",
+       "origen": [
+        "Actividad 3"
+       ]
+      }
+     ]
+    }
+   ],
+   "habilidades": [
+    "OAb",
+    "OAc",
+    "OAd",
+    "OAe",
+    "OAf"
+   ],
+   "actividades": [
+    {
+     "n": 1,
+     "tipo": "actividad",
+     "titulo": "¿Cómo funcionan los sistemas naturales?",
+     "oa": [
+      "OA2",
+      "OAb",
+      "OAc",
+      "OAd"
+     ],
+     "horas": 16
+    },
+    {
+     "n": 2,
+     "tipo": "actividad",
+     "titulo": "Analizando la relación entre el flujo de materia y energía en el ecosistema.",
+     "oa": [
+      "OA2",
+      "OAb",
+      "OAc",
+      "OAd",
+      "OAf"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 3,
+     "tipo": "actividad",
+     "titulo": "Estudiando la dinámica de poblaciones",
+     "oa": [
+      "OA2",
+      "OAc",
+      "OAd",
+      "OAf"
+     ],
+     "horas": 8
+    },
+    {
+     "n": 4,
+     "tipo": "actividad",
+     "titulo": "Servicios ecosistémicos: ¿para qué y hasta dónde?",
+     "oa": [
+      "OA2",
+      "OAd",
+      "OAe",
+      "OAf"
+     ],
+     "horas": 10
+    },
+    {
+     "n": null,
+     "tipo": "evaluacion",
+     "titulo": "Analizando la relación entre los factores antrópicos y los servicios ecosistémicos",
+     "oa": [
+      "OA2",
+      "OAb",
+      "OAc",
+      "OAd",
+      "OAe",
+      "OAf"
+     ],
+     "horas": 10
+    }
+   ]
+  },
+  {
+   "eje": "Biología de los Ecosistemas",
+   "unidad": 3,
+   "nombre": "Investigando evidencias del cambio climático para generar conciencia ambiental",
+   "oa": [
+    {
+     "oa": "OA3",
+     "texto": "Explicar los efectos del cambio climático sobre la biodiversidad, la productividad biológica y la resiliencia de los ecosistemas, así como sus consecuencias sobre los recursos naturales, las personas y el desarrollo sostenible.",
+     "indicadores": [
+      {
+       "id": "OA3-i1",
+       "texto": "Investigan el fenómeno del cambio climático, su origen e implicancias, evaluando la validez de información proveniente de diversas fuentes.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1"
+       ]
+      },
+      {
+       "id": "OA3-i2",
+       "texto": "Explican el cambio climático a partir de modelos, analizando las relaciones entre fenómenos como cambios globales, contaminación, efecto invernadero y actividad humana.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA3-i3",
+       "texto": "Describen los principales efectos del cambio climático en la atmósfera, la litósfera y la hidrósfera, considerando variables como temperatura, pH, corrientes marinas, nivel del mar y recursos naturales.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA3-i4",
+       "texto": "Explican cómo la diversidad biológica aporta resiliencia a los ecosistemas ante cambios ambientales a diferentes escalas.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA3-i5",
+       "texto": "Analizan efectos del cambio climático en la productividad biológica de especies en los últimos años, y las políticas para el desarrollo sostenible y el bienestar de las personas.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3"
+       ]
+      }
+     ]
+    },
+    {
+     "oa": "OA4",
+     "texto": "Investigar y comunicar cómo la sociedad, mediante la ciencia y la tecnología, puede prevenir, mitigar o reparar los efectos del cambio climático sobre los componentes y procesos biológicos de los sistemas naturales.",
+     "indicadores": [
+      {
+       "id": "OA4-i1",
+       "texto": "Investigan cómo la ciencia y la tecnología se inspiran de la naturaleza para crear soluciones innovadoras a efectos del cambio climático.",
+       "origen": [
+        "Evaluación",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA4-i2",
+       "texto": "Diseñan y comunican soluciones en contextos locales para la prevención, mitigación y adaptación frente a los efectos del cambio climático.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA4-i3",
+       "texto": "Analizan críticamente las implicancias éticas, económicas, sociales y ambientales de la actividad científica y tecnológica para dar soluciones al problema del cambio climático.",
+       "origen": [
+        "Evaluación",
+        "Actividad 4"
+       ]
+      }
+     ]
+    }
+   ],
+   "habilidades": [
+    "OAc",
+    "OAd",
+    "OAf",
+    "OAg",
+    "OAh",
+    "OAi"
+   ],
+   "actividades": [
+    {
+     "n": 1,
+     "tipo": "actividad",
+     "titulo": "Tomando conciencia sobre el cambio climático",
+     "oa": [
+      "OA3",
+      "OAc",
+      "OAd",
+      "OAf"
+     ],
+     "horas": 8
+    },
+    {
+     "n": 2,
+     "tipo": "actividad",
+     "titulo": "¿Y qué hacemos con las evidencias del cambio climático?",
+     "oa": [
+      "OA3",
+      "OAc",
+      "OAd",
+      "OAf"
+     ],
+     "horas": 6
+    },
+    {
+     "n": 3,
+     "tipo": "actividad",
+     "titulo": "Crisis climática, ecosistemas y biodiversidad: ¿Soy consciente del desequilibrio?",
+     "oa": [
+      "OA3",
+      "OAf",
+      "OAh",
+      "OAi"
+     ],
+     "horas": 10
+    },
+    {
+     "n": 4,
+     "tipo": "actividad",
+     "titulo": "Tomando decisiones frente al cambio climático",
+     "oa": [
+      "OA3",
+      "OA4",
+      "OAg",
+      "OAh",
+      "OAi"
+     ],
+     "horas": 10
+    },
+    {
+     "n": null,
+     "tipo": "evaluacion",
+     "titulo": "Midiendo nuestra huella de carbono",
+     "oa": [
+      "OA3",
+      "OA4",
+      "OAc",
+      "OAd",
+      "OAf",
+      "OAg",
+      "OAh",
+      "OAi"
+     ],
+     "horas": 10
+    }
+   ]
+  },
+  {
+   "eje": "Biología de los Ecosistemas",
+   "unidad": 4,
+   "nombre": "Integrando la biología con otras ciencias para dar solución a problemas",
+   "oa": [
+    {
+     "oa": "OA5",
+     "texto": "Valorar la importancia de la integración de los conocimientos de la biología con otras ciencias para el análisis y la propuesta de soluciones a problemas actuales presentes en sistemas naturales, considerando las implicancias éticas, sociales y ambientales.",
+     "indicadores": [
+      {
+       "id": "OA5-i1",
+       "texto": "Formulan preguntas sobre problemas actuales presentes en sistemas naturales, a partir de la observación de fenómenos.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA5-i2",
+       "texto": "Investigan problemas socio\u0002ambientales que afecten a los ecosistemas y la biodiversidad, y posibles soluciones para su mitigación.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1",
+        "Actividad 3",
+        "Actividad 4"
+       ]
+      },
+      {
+       "id": "OA5-i3",
+       "texto": "Relacionan diversos conceptos, principios y modelos de las ciencias biológicas para explicar la dinámica sistémica del medio ambiente.",
+       "origen": [
+        "Evaluación",
+        "Actividad 1"
+       ]
+      },
+      {
+       "id": "OA5-i4",
+       "texto": "Argumentan la importancia de integrar conocimientos de las ciencias biológicas junto con otras ciencias y áreas para comprender problemas socio-ambientales contingentes en diversos contextos.",
+       "origen": [
+        "Evaluación",
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA5-i5",
+       "texto": "Describen problemas y controversias públicas relacionadas con los sistemas naturales, considerando perspectivas desde diversas disciplinas.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2"
+       ]
+      },
+      {
+       "id": "OA5-i6",
+       "texto": "Analizan críticamente posibles soluciones a problemas asociados a sistemas naturales, considerando implicancias éticas, económicas, sociales y ambientales.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2",
+        "Actividad 3"
+       ]
+      },
+      {
+       "id": "OA5-i7",
+       "texto": "Diseñan proyectos para encontrar soluciones a problemas ambientales que afectan a los sistemas naturales, la sociedad y las personas.",
+       "origen": [
+        "Evaluación",
+        "Actividad 2",
+        "Actividad 3",
+        "Actividad 4"
+       ]
+      }
+     ]
+    }
+   ],
+   "habilidades": [
+    "OAa",
+    "OAb",
+    "OAd",
+    "OAe",
+    "OAf",
+    "OAg",
+    "OAi"
+   ],
+   "actividades": [
+    {
+     "n": 1,
+     "tipo": "actividad",
+     "titulo": "¡Despierta! Sin naturaleza no hay futuro…",
+     "oa": [
+      "OA5",
+      "OAa",
+      "OAd",
+      "OAe",
+      "OAf",
+      "OAi"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 2,
+     "tipo": "actividad",
+     "titulo": "¿Camino a la conciencia ecosistémica?",
+     "oa": [
+      "OA5",
+      "OAa",
+      "OAb",
+      "OAd",
+      "OAe",
+      "OAf",
+      "OAi"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 3,
+     "tipo": "actividad",
+     "titulo": "Por ti, las nuevas generaciones y la vida…",
+     "oa": [
+      "OA5",
+      "OAb",
+      "OAd",
+      "OAe",
+      "OAf",
+      "OAg"
+     ],
+     "horas": 12
+    },
+    {
+     "n": 4,
+     "tipo": "actividad",
+     "titulo": "¡Conciencia es acción!",
+     "oa": [
+      "OA5",
+      "OAe",
+      "OAg"
+     ],
+     "horas": 12
+    },
+    {
+     "n": null,
+     "tipo": "evaluacion",
+     "titulo": "El rol de la ciudadanía en el cuidado del medio ambiente",
+     "oa": [
+      "OA5",
+      "OAa",
+      "OAb",
+      "OAd",
+      "OAe",
+      "OAf",
+      "OAg",
+      "OAi"
+     ],
+     "horas": 11
+    }
+   ]
+  }
+ ]
+}
