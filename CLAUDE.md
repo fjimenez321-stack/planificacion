@@ -39,6 +39,7 @@ Toda planificación respeta **exactamente** el formato institucional de `formato
 
 ```
 formato/              plantilla .docx + especificación del formato
+calendario/           <año>.yaml (fechas del colegio, fuente) + <año>.md (semanas por unidad, generado con scripts/calendario.py)
 scripts/              generar_docx.py (genera y valida) · programas/extraer_tablas.py · programas/extraer_actividades.py (programas 2021 de 3° y 4° medio) · programas/extraer_actividades_fisica.py (Física 3°-4° medio)
 programas/<nivel>/    programa oficial completo por nivel (1M, 2M, 3M, 4M, 5B, 6B, 7B, 8B…)
   programa.json       ejes → unidades → OA → indicadores (con id), para análisis

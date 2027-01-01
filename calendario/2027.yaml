@@ -1,0 +1,15 @@
+# Calendario escolar 2027 — fuente: lámina "Calendario escolar 2027" del colegio (30-12-2026)
+# y aviso de Felipe (31-12-2026): semana completa libre en Fiestas Patrias, recuperada en diciembre.
+anio: 2027
+primer_semestre: {inicio: 2027-03-03, termino: 2027-07-02}
+segundo_semestre: {inicio: 2027-07-21, termino: 2027-12-03}
+receso_fiestas_patrias: {inicio: 2027-09-13, termino: 2027-09-17}
+# Por confirmar con el colegio: se asume que los días del receso se suman DESPUÉS del 3 de diciembre.
+recuperacion: {inicio: 2027-12-06, termino: 2027-12-10}
+cierre_actas_4M: 2027-11-12
+jornadas_sin_clases: [2027-03-01, 2027-03-02, 2027-07-19, 2027-07-20]
+feriados: [2027-03-26, 2027-05-21, 2027-06-21, 2027-06-28, 2027-09-17, 2027-10-11, 2027-11-01, 2027-12-08]
+# Semana 1 de las planificaciones = primera semana completa (la del 3 al 5 de marzo queda para inicio y diagnóstico)
+semana_1: 2027-03-08
+# Semanas de planificación que caben antes de las vacaciones de invierno, por curso
+semanas_primer_semestre: {defecto: 17, 3M-biologia-ecosistemas: 16}
