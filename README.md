@@ -29,6 +29,11 @@ pip install -r requirements.txt
 python scripts/generar_docx.py cursos/2M-fisica/planificaciones/2027/U3-energia-momentum.yaml
 ```
 
+## Calendario
+
+Las fechas del colegio están en `calendario/2027.yaml`. Si cambian, edítalas y corre `python scripts/calendario.py 2027`:
+actualiza el mes de cada unidad y la tabla de [`calendario/2027.md`](calendario/2027.md). Después regenera los .docx.
+
 ## Cursos
 
 | Curso | Planificaciones |

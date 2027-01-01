@@ -1,13 +1,13 @@
 # Segundo Medio · Biología · 2027 — generado desde el borrador anual; editar aquí.
 estado: borrador
-version: 1
+version: 2
 anio: 2027
 encabezado:
   unidad: 'UNIDAD III: Genética'
   profesor: Felipe Jiménez
   curso: Segundo Medio
   asignatura: Biología
-  mes: Agosto a noviembre
+  mes: Agosto a octubre
 proposito: Investigar y argumentar, basándose en evidencias, cómo se transmite el material genético mediante
   la mitosis y la meiosis, y explicar los procesos de herencia aplicando los principios de Mendel.
 objetivos:
